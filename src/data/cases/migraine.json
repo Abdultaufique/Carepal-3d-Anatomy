@@ -1,0 +1,64 @@
+{
+  "id": "migraine",
+  "title": "Migraine / Neurovascular Headache",
+  "category": "Neurology",
+  "severityBadge": "Acute Episode",
+  "summary": "Visualizes trigeminal neurovascular activation in the cranial region and how early migraine therapy calms throbbing pain intensity.",
+  "primaryOrgans": ["brain"],
+  "hotspotPosition": [0, 1.67, 0.04],
+  "stages": [
+    {
+      "day": 1,
+      "title": "Aura & Vascular Onset",
+      "description": "Sensory sensitivity and unilateral cranial throbbing begin.",
+      "organHighlight": ["brain"],
+      "painLevel": 80,
+      "recoveryPercent": 15
+    },
+    {
+      "day": 2,
+      "title": "Peak Neurovascular Inflammation",
+      "description": "Cranial vessels dilate; light and sound sensitivity peak.",
+      "organHighlight": ["brain"],
+      "painLevel": 65,
+      "recoveryPercent": 48
+    },
+    {
+      "day": 3,
+      "title": "Postdrome & Recovery",
+      "description": "Vascular tone stabilizes and pain recedes to mild fatigue.",
+      "organHighlight": ["brain"],
+      "painLevel": 15,
+      "recoveryPercent": 94
+    }
+  ],
+  "treatments": [
+    {
+      "id": "migraine-tablet",
+      "label": "Migraine Tablet (Generic Triptan)",
+      "description": "Targets cranial vessels to reduce neurogenic inflammation.",
+      "recoveryBoost": 1.5,
+      "painReduction": 45
+    },
+    {
+      "id": "dark-rest",
+      "label": "Dark Quiet Rest + Hydration",
+      "description": "Reduces sensory triggers (light/dB) while medication takes effect.",
+      "recoveryBoost": 1.2,
+      "painReduction": 20
+    }
+  ],
+  "redFlags": [
+    "Sudden 'thunderclap' headache reaching peak intensity in seconds",
+    "Fever, stiff neck, confusion, or vision/speech loss",
+    "Headache following head trauma"
+  ],
+  "graphSeries": [
+    { "day": "0h", "withTreatmentRecovery": 10, "withoutTreatmentRecovery": 10, "withTreatmentPain": 85, "withoutTreatmentPain": 85 },
+    { "day": "1h", "withTreatmentRecovery": 48, "withoutTreatmentRecovery": 18, "withTreatmentPain": 52, "withoutTreatmentPain": 82 },
+    { "day": "2h", "withTreatmentRecovery": 78, "withoutTreatmentRecovery": 28, "withTreatmentPain": 24, "withoutTreatmentPain": 76 },
+    { "day": "4h", "withTreatmentRecovery": 92, "withoutTreatmentRecovery": 45, "withTreatmentPain": 12, "withoutTreatmentPain": 62 },
+    { "day": "12h", "withTreatmentRecovery": 98, "withoutTreatmentRecovery": 72, "withTreatmentPain": 5, "withoutTreatmentPain": 34 }
+  ],
+  "timelineDisclaimer": "Illustrative episode curve. Acute migraines typically resolve within hours to 1–3 days depending on triggers and timing."
+}

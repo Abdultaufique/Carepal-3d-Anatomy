@@ -1,0 +1,62 @@
+{
+  "id": "type2-diabetes",
+  "title": "Type-2 Diabetes (Glycemic Control)",
+  "category": "Endocrine & Metabolic",
+  "severityBadge": "Metabolic Tracking",
+  "summary": "Explores post-meal blood glucose spikes, hepatic insulin signaling, and how nutrition, movement, and insulin/oral therapy smooth glycemic curves.",
+  "primaryOrgans": ["liver", "stomach", "kidney_L"],
+  "hotspotPosition": [-0.08, 1.14, 0.05],
+  "stages": [
+    {
+      "day": 1,
+      "title": "Post-Prandial Hyperglycemia",
+      "description": "Elevated glucose (>180 mg/dL) stresses vascular and renal filtration.",
+      "organHighlight": ["liver", "stomach"],
+      "painLevel": 20,
+      "recoveryPercent": 22
+    },
+    {
+      "day": 7,
+      "title": "Improved Insulin Sensitivity",
+      "description": "Post-meal walks and balanced carbohydrates blunt glucose peaks.",
+      "organHighlight": ["liver"],
+      "painLevel": 10,
+      "recoveryPercent": 64
+    },
+    {
+      "day": 21,
+      "title": "Steady Time-in-Range",
+      "description": "Fasting and post-meal glucose remain largely within 80–130 mg/dL.",
+      "organHighlight": ["liver", "kidney_L"],
+      "painLevel": 4,
+      "recoveryPercent": 90
+    }
+  ],
+  "treatments": [
+    {
+      "id": "insulin-therapy",
+      "label": "Subcutaneous Insulin / Glucose Therapy",
+      "description": "Enhances cellular glucose uptake and reduces hepatic glucose output.",
+      "recoveryBoost": 1.45,
+      "painReduction": 15
+    },
+    {
+      "id": "post-meal-walk",
+      "label": "15-Min Post-Meal Activity",
+      "description": "Skeletal muscle contraction absorbs glucose independently of insulin.",
+      "recoveryBoost": 1.25,
+      "painReduction": 10
+    }
+  ],
+  "redFlags": [
+    "Blood sugar > 300 mg/dL with excessive thirst, nausea, or fruity breath",
+    "Severe hypoglycemia (< 55 mg/dL) with confusion or shakiness"
+  ],
+  "graphSeries": [
+    { "day": "Day 1", "withTreatmentRecovery": 24, "withoutTreatmentRecovery": 18, "withTreatmentPain": 25, "withoutTreatmentPain": 30 },
+    { "day": "Day 5", "withTreatmentRecovery": 52, "withoutTreatmentRecovery": 22, "withTreatmentPain": 16, "withoutTreatmentPain": 32 },
+    { "day": "Day 10", "withTreatmentRecovery": 74, "withoutTreatmentRecovery": 25, "withTreatmentPain": 10, "withoutTreatmentPain": 34 },
+    { "day": "Day 21", "withTreatmentRecovery": 91, "withoutTreatmentRecovery": 29, "withTreatmentPain": 5, "withoutTreatmentPain": 35 }
+  ],
+  "timelineDisclaimer": "Illustrative glycemic trend for education. Consult an endocrinologist or physician before adjusting medications."
+}

@@ -1,0 +1,62 @@
+{
+  "id": "hypertension",
+  "title": "Hypertension (Elevated Blood Pressure)",
+  "category": "Cardiovascular",
+  "severityBadge": "Chronic Management",
+  "summary": "Demonstrates sustained arterial pressure load on the heart and renal vasculature, and how lifestyle + therapy gradually restore target BP.",
+  "primaryOrgans": ["heart", "kidney_L", "kidney_R"],
+  "hotspotPosition": [0.04, 1.26, 0.06],
+  "stages": [
+    {
+      "day": 1,
+      "title": "Elevated Baseline",
+      "description": "Systolic pressure >145 mmHg increases left ventricular workload.",
+      "organHighlight": ["heart"],
+      "painLevel": 25,
+      "recoveryPercent": 20
+    },
+    {
+      "day": 14,
+      "title": "Vascular Adaptation",
+      "description": "Consistent sodium reduction, walking, and adherence lower arterial resistance.",
+      "organHighlight": ["heart", "kidney_L"],
+      "painLevel": 12,
+      "recoveryPercent": 62
+    },
+    {
+      "day": 30,
+      "title": "Target Range Stabilization",
+      "description": "Blood pressure trends into the <130/85 mmHg protective range.",
+      "organHighlight": ["heart"],
+      "painLevel": 5,
+      "recoveryPercent": 92
+    }
+  ],
+  "treatments": [
+    {
+      "id": "lifestyle-dash",
+      "label": "Low-Sodium + Daily Activity",
+      "description": "Reduces fluid retention and improves endothelial elasticity.",
+      "recoveryBoost": 1.25,
+      "painReduction": 10
+    },
+    {
+      "id": "antihypertensive",
+      "label": "Antihypertensive Regimen (Generic)",
+      "description": "Relaxes peripheral vessels and lowers cardiac afterload.",
+      "recoveryBoost": 1.45,
+      "painReduction": 15
+    }
+  ],
+  "redFlags": [
+    "BP >= 180/120 mmHg with chest pain or shortness of breath",
+    "Sudden severe headache, numbness, or blurred vision"
+  ],
+  "graphSeries": [
+    { "day": "Wk 1", "withTreatmentRecovery": 25, "withoutTreatmentRecovery": 15, "withTreatmentPain": 30, "withoutTreatmentPain": 35 },
+    { "day": "Wk 2", "withTreatmentRecovery": 54, "withoutTreatmentRecovery": 20, "withTreatmentPain": 20, "withoutTreatmentPain": 36 },
+    { "day": "Wk 3", "withTreatmentRecovery": 76, "withoutTreatmentRecovery": 24, "withTreatmentPain": 12, "withoutTreatmentPain": 38 },
+    { "day": "Wk 4", "withTreatmentRecovery": 92, "withoutTreatmentRecovery": 28, "withTreatmentPain": 6, "withoutTreatmentPain": 40 }
+  ],
+  "timelineDisclaimer": "Illustrative multi-week trend. Blood pressure control requires ongoing clinician-guided monitoring."
+}

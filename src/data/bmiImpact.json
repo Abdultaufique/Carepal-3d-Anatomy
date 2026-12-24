@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "title": "How the body changes between slim and high BMI",
+  "disclaimer": "Educational information, not a diagnosis. BMI is a screening number: it does not separate muscle from fat and varies with age, sex and ethnicity. Talk to a doctor or dietitian about your own health.",
+  "sources_to_verify": [
+    {"name": "Cleveland Clinic - BMI and health risks", "note": "cited in the source screenshot"},
+    {"name": "American Heart Association (heart.org) - weight and heart health", "note": "cited in the source screenshot"},
+    {"name": "WHO - BMI classification (adult) and the Asia-Pacific cut-offs", "note": "verify current numbers before release"}
+  ],
+  "bands": [
+    {"id": "underweight", "label": "Low BMI", "range": "< 18.5", "color": "#3b82f6"},
+    {"id": "normal", "label": "Typical range", "range": "18.5 - 24.9", "color": "#22c55e"},
+    {"id": "overweight", "label": "Higher BMI", "range": "25 - 29.9", "color": "#f59e0b"},
+    {"id": "obese", "label": "High BMI", "range": ">= 30", "color": "#ef4444"}
+  ],
+  "cutoff_note": "Offer a toggle 'Asian cut-offs' (lower overweight/obesity thresholds are used for South Asian populations); default to the setting your product owner / clinical reviewer chooses.",
+  "categories": [
+    {
+      "id": "heart_vessels", "title": "Heart & blood vessels", "icon": "heart",
+      "high": "A higher BMI tends to make the heart work harder and is linked with higher blood pressure and less favourable blood fats (triglycerides and LDL cholesterol).",
+      "low": "A very low BMI can mean fewer body reserves, so the heart and circulation can come under extra strain during illness or dehydration.",
+      "visual": {
+        "focus": ["Left ventricle", "Right ventricle", "Left atrium", "Right atrium", "Ascending aorta", "Aortic arch"],
+        "high": "Stronger, slightly faster heartbeat about the heart pivot; arteries tighter and a deeper red; denser, faster blood particles; small fat-deposit specks on artery walls as an illustration; BP chip rises.",
+        "low": "Slightly weaker, quicker beat when 'illness / dehydration' toggle is on; thinner, paler flow; BP chip may drop.",
+        "camera": "chest close-up"
+      }
+    },
+    {
+      "id": "metabolism_hormones", "title": "Metabolism & hormones", "icon": "flame",
+      "high": "Extra body fat, especially around the waist, makes the body respond less well to insulin and raises the risk of type 2 diabetes.",
+      "low": "A very low BMI can upset hormone balance, reduce fertility and lead to nutrient deficiencies.",
+      "visual": {
+        "focus": ["Pancreas", "Liver", "Stomach"],
+        "high": "Pancreas glows as it works harder; glucose particles (gold) stay crowded in the blood; 'insulin key' icons fail to open cell doors (small illustration window); visceral fat glow around the abdominal organs.",
+        "low": "Pancreas/liver dim; sparse nutrient particles; hormone signal rings fade.",
+        "camera": "abdomen close-up"
+      }
+    },
+    {
+      "id": "lungs_digestion", "title": "Lungs & digestion", "icon": "wind",
+      "high": "Extra weight around the abdomen can press up on the diaphragm and stomach, and is linked with sleep apnoea, breathlessness, acid reflux (GERD) and gallbladder problems.",
+      "low": "Not highlighted in the source for low BMI (show a neutral note only).",
+      "visual": {
+        "focus": ["Diaphragm", "Stomach", "Gallbladder", "Oesophagus", "Superior lobe of right lung", "Inferior lobe of right lung", "Superior lobe of left lung", "Inferior lobe of left lung"],
+        "high": "Abdominal fat layer pushes the diaphragm up a few millimetres (translate about the organ pivots, subtle); lungs expand a little less (breathing amplitude -15..-25%); stomach slightly compressed; faint acid dots rise at the lower oesophagus (GERD illustration); gallbladder highlighted.",
+        "low": "Normal breathing; no highlight.",
+        "camera": "chest-to-abdomen medium shot, side view available"
+      }
+    },
+    {
+      "id": "bones_joints_kidneys", "title": "Bones, joints & kidneys", "icon": "bone",
+      "high": "More body weight puts extra load on the knees and hips, and is linked with a higher risk of chronic kidney disease and kidney stones.",
+      "low": "A low BMI is linked with lower bone density (osteoporosis), anaemia and weaker immunity.",
+      "visual": {
+        "focus": ["Femur.r", "Femur.l", "Tibia.r", "Tibia.l", "Patella.r", "Patella.l", "Kidney.r", "Kidney.l", "Urinary bladder"],
+        "high": "Load arrows on hips/knees that scale with weight and a soft red stress glow on the joint surfaces; kidneys get a mild 'workload' tint; optional tiny crystal specks in the renal pelvis as a stone-risk illustration (clearly labelled illustration).",
+        "low": "Bones shown slightly more translucent/porous (texture/opacity cue, labelled 'illustration of lower bone density'); blood flow paler for the anaemia note.",
+        "camera": "legs/pelvis shot, then kidney close-up"
+      }
+    },
+    {
+      "id": "skin_temperature", "title": "Skin & temperature regulation", "icon": "thermometer",
+      "high": "Body fat insulates and cushions, which helps hold heat.",
+      "low": "A very low BMI can show up as dry skin and feeling cold easily; in severe undernutrition fine body hair (lanugo) can appear.",
+      "visual": {
+        "focus": ["Skin", "fat layer"],
+        "high": "Thicker warm-yellow fat layer in the cutaway with a warm insulating glow; heat-loss arrows are smaller.",
+        "low": "Thin fat layer, cooler blue tint on the skin, larger heat-loss arrows, a small 'feels cold' chip (no hair rendering needed).",
+        "camera": "torso cutaway through skin and fat layer"
+      }
+    }
+  ],
+  "wording_rules": [
+    "Say 'is linked with', 'tends to', 'can' - never 'causes' or 'you have'.",
+    "Never shame; use neutral labels (Low / Typical / Higher / High BMI).",
+    "Always show the BMI limitations note and the disclaimer on this screen.",
+    "Children, teens and pregnancy: show 'BMI categories for adults only' and hide the bands."
+  ]
+}

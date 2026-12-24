@@ -1,0 +1,63 @@
+{
+  "id": "fracture-healing",
+  "title": "Fracture Healing (Bone Remodeling)",
+  "category": "Orthopedics",
+  "severityBadge": "Multi-Week Recovery",
+  "summary": "Tracks skeletal repair phases from acute hematoma and soft callus formation to mineralized bone remodeling.",
+  "primaryOrgans": ["skeleton", "knee_R"],
+  "hotspotPosition": [0.13, 0.42, 0.04],
+  "stages": [
+    {
+      "day": 1,
+      "title": "Inflammatory & Hematoma Phase",
+      "description": "Immune cells clear debris and initiate repair signaling around the fracture.",
+      "organHighlight": ["skeleton", "knee_R"],
+      "painLevel": 72,
+      "recoveryPercent": 12
+    },
+    {
+      "day": 14,
+      "title": "Soft Callus Formation",
+      "description": "Fibrocartilage bridges the bone gap; immobilization protects alignment.",
+      "organHighlight": ["skeleton"],
+      "painLevel": 38,
+      "recoveryPercent": 46
+    },
+    {
+      "day": 42,
+      "title": "Hard Callus & Remodeling",
+      "description": "Osteoblasts mineralize new bone; guided physical therapy restores strength.",
+      "organHighlight": ["skeleton", "knee_R"],
+      "painLevel": 12,
+      "recoveryPercent": 88
+    }
+  ],
+  "treatments": [
+    {
+      "id": "immobilization-pt",
+      "label": "Immobilization + Guided Rehab",
+      "description": "Protects bone alignment early, then applies controlled load for remodeling.",
+      "recoveryBoost": 1.4,
+      "painReduction": 25
+    },
+    {
+      "id": "nutrition-vitd",
+      "label": "Calcium, Vitamin D & Protein",
+      "description": "Supplies mineral matrix building blocks for osteogenesis.",
+      "recoveryBoost": 1.2,
+      "painReduction": 10
+    }
+  ],
+  "redFlags": [
+    "Numbness, tingling, or cold/pale toes or fingers below the cast",
+    "Worsening throbbing pain unrelieved by elevation",
+    "Fever or foul odor beneath a cast/dressing"
+  ],
+  "graphSeries": [
+    { "day": "Wk 1", "withTreatmentRecovery": 14, "withoutTreatmentRecovery": 10, "withTreatmentPain": 72, "withoutTreatmentPain": 78 },
+    { "day": "Wk 2", "withTreatmentRecovery": 36, "withoutTreatmentRecovery": 22, "withTreatmentPain": 45, "withoutTreatmentPain": 62 },
+    { "day": "Wk 4", "withTreatmentRecovery": 68, "withoutTreatmentRecovery": 40, "withTreatmentPain": 24, "withoutTreatmentPain": 48 },
+    { "day": "Wk 6", "withTreatmentRecovery": 89, "withoutTreatmentRecovery": 56, "withTreatmentPain": 10, "withoutTreatmentPain": 36 }
+  ],
+  "timelineDisclaimer": "Illustrative orthopedic timeline. Bone healing typically spans 4–12+ weeks depending on bone site and age."
+}

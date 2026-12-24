@@ -1,0 +1,350 @@
+import { canon } from '../utils/meshNames';
+
+export interface OrganGroupSpec {
+  id: string;
+  name: string;
+  region: 'Thoracic' | 'Abdominal' | 'Pelvic' | 'Neck';
+  location: string;
+  mainFunction: string;
+  description: string;
+  /** Exact Z-Anatomy mesh names from public/models/organs.glb */
+  meshNames: string[];
+  /** Female Open Anatomy 3D mesh names from public/models/female/anatomy-female.glb */
+  femaleMeshNames?: string[];
+  /** Optional dedicated high-detail pack under public/models/organs/ */
+  detailPackUrl?: string;
+  /** Optional filter mode when a paired pack (lungs/kidneys/intestine/stomach) contains multiple organs */
+  detailFilter?: 'all' | 'right' | 'left' | 'small_intestine' | 'large_intestine' | 'stomach_only' | 'liver_only';
+}
+
+export const ORGAN_GROUPS: OrganGroupSpec[] = [
+  {
+    id: 'heart',
+    name: 'Heart',
+    region: 'Thoracic',
+    location: 'Middle mediastinum between the left and right lungs, behind the sternum',
+    mainFunction: 'Pumps oxygenated blood to the systemic circulation and deoxygenated blood to the lungs.',
+    description:
+      'Four-chambered muscular pump with coronary arteries, cardiac veins, pulmonary trunk, and aortic root.',
+    meshNames: ['Left ventricle', 'Right ventricle', 'Left atrium', 'Right atrium'],
+    femaleMeshNames: ['heart'],
+    detailPackUrl: '/models/organs/organ_heart.glb',
+    detailFilter: 'all',
+  },
+  {
+    id: 'lung_r',
+    name: 'Right Lung',
+    region: 'Thoracic',
+    location: 'Right pleural cavity of the thorax',
+    mainFunction: 'Performs alveolar oxygen uptake and carbon dioxide exchange.',
+    description:
+      'Three-lobed right lung (superior, middle, and inferior lobes) supplied by the right main, lobar, and segmental bronchi.',
+    meshNames: [
+      'Superior lobe of right lung',
+      'Middle lobe of right lung',
+      'Inferior lobe of right lung',
+      'Intermediate bronchus.r',
+      'Middle lobar bronchus.r',
+      'Right inferior lobar bronchus',
+    ],
+    femaleMeshNames: ['lung_r'],
+    detailPackUrl: '/models/organs/organ_lungs.glb',
+    detailFilter: 'right',
+  },
+  {
+    id: 'lung_l',
+    name: 'Left Lung',
+    region: 'Thoracic',
+    location: 'Left pleural cavity of the thorax, adjacent to the cardiac notch',
+    mainFunction: 'Performs alveolar oxygen uptake and carbon dioxide exchange.',
+    description:
+      'Two-lobed left lung (superior and inferior lobes) with lingular and basal bronchial branches.',
+    meshNames: [
+      'Superior lobe of left lung',
+      'Inferior lobe of left lung',
+      'Left inferior lobar bronchus',
+    ],
+    femaleMeshNames: ['lung_l'],
+    detailPackUrl: '/models/organs/organ_lungs.glb',
+    detailFilter: 'left',
+  },
+  {
+    id: 'trachea',
+    name: 'Trachea',
+    region: 'Thoracic',
+    location: 'Anterior neck and superior mediastinum, anterior to the oesophagus',
+    mainFunction: 'Conducts inhaled and exhaled air between the larynx and main bronchi.',
+    description: 'Cartilage-supported airway tube bifurcating into the left and right main bronchi.',
+    meshNames: ['Trachea'],
+    femaleMeshNames: ['trachea'],
+  },
+  {
+    id: 'bronchi',
+    name: 'Bronchi',
+    region: 'Thoracic',
+    location: 'Inferior to the tracheal carina, entering the right and left lung hila',
+    mainFunction: 'Distributes inspired air from the trachea into the lobar and segmental bronchi of both lungs.',
+    description: 'Cartilage-supported main, lobar, and segmental conducting airways.',
+    meshNames: [
+      'Right main bronchus',
+      'Left main bronchus',
+      'Right superior lobar bronchus',
+      'Left superior lobar bronchus',
+    ],
+    femaleMeshNames: ['bronchi'],
+  },
+  {
+    id: 'larynx',
+    name: 'Larynx',
+    region: 'Neck',
+    location: 'Anterior neck between the pharynx/hyoid bone superiorly and the trachea inferiorly',
+    mainFunction: 'Protects the lower airway during swallowing (epiglottis) and produces vocal fold phonation.',
+    description: 'Cartilaginous voice box composed of thyroid, cricoid, arytenoid cartilages, and epiglottis.',
+    meshNames: [],
+    femaleMeshNames: ['larynx', 'epiglottis'],
+  },
+  {
+    id: 'diaphragm',
+    name: 'Diaphragm',
+    region: 'Thoracic',
+    location: 'Dome-shaped musculotendinous partition separating the thoracic cavity (lungs, heart) from the abdominal cavity (liver, stomach)',
+    mainFunction: 'Primary muscle of inspiration; flattens downward on contraction to draw air into the lungs.',
+    description: 'Curved thoracic–abdominal septum pierced by the esophagus, aorta, and inferior vena cava.',
+    meshNames: [],
+    femaleMeshNames: ['diaphragm'],
+  },
+  {
+    id: 'liver',
+    name: 'Liver',
+    region: 'Abdominal',
+    location: 'Right upper quadrant beneath the diaphragm',
+    mainFunction: 'Regulates blood glucose storage, protein synthesis, detoxification, and bile production.',
+    description:
+      'Largest internal solid organ, receiving dual blood supply and draining bile via the bile duct.',
+    meshNames: ['Liver', 'Bile duct'],
+    femaleMeshNames: ['liver'],
+    detailPackUrl: '/models/organs/organ_liver.glb',
+    detailFilter: 'liver_only',
+  },
+  {
+    id: 'gallbladder',
+    name: 'Gallbladder',
+    region: 'Abdominal',
+    location: 'Inferior surface of the right lobe of the liver',
+    mainFunction: 'Stores and concentrates bile before releasing it into the duodenum.',
+    description: 'Pear-shaped biliary reservoir connected to the common bile duct.',
+    meshNames: ['Gallbladder'],
+    femaleMeshNames: ['gallbladder'],
+  },
+  {
+    id: 'stomach',
+    name: 'Stomach',
+    region: 'Abdominal',
+    location: 'Left upper quadrant between the oesophagus and duodenum',
+    mainFunction: 'Secretes gastric acid and enzymes to break down food and oral tablets into chyme.',
+    description: 'J-shaped muscular digestive organ with cardiac, fundic, body, and pyloric regions.',
+    meshNames: ['Stomach'],
+    femaleMeshNames: ['stomach'],
+    detailPackUrl: '/models/organs/organ_stomach.glb',
+    detailFilter: 'stomach_only',
+  },
+  {
+    id: 'oesophagus',
+    name: 'Oesophagus',
+    region: 'Thoracic',
+    location: 'Posterior mediastinum behind the trachea, passing through the diaphragm',
+    mainFunction: 'Propels swallowed food, liquids, and oral tablets to the stomach via peristalsis.',
+    description: 'Fibromuscular tube connecting the pharynx to the gastric cardia.',
+    meshNames: ['Oesophagus'],
+    femaleMeshNames: ['esophagus'],
+  },
+  {
+    id: 'pancreas',
+    name: 'Pancreas',
+    region: 'Abdominal',
+    location: 'Retroperitoneal upper abdomen behind the stomach, nestled in the duodenal curve',
+    mainFunction: 'Secretes insulin/glucagon for blood glucose regulation and digestive enzymes into the duodenum.',
+    description: 'Dual endocrine and exocrine gland with main and accessory pancreatic ducts.',
+    meshNames: ['Pancreas', 'Pancreatic duct', 'Accessory pancreatic duct'],
+    femaleMeshNames: ['pancreas'],
+    detailPackUrl: '/models/organs/organ_pancreas.glb',
+    detailFilter: 'all',
+  },
+  {
+    id: 'spleen',
+    name: 'Spleen',
+    region: 'Abdominal',
+    location: 'Left upper quadrant beneath the 9th–11th ribs, lateral to the stomach',
+    mainFunction: 'Filters aged red blood cells and coordinates adaptive immune responses.',
+    description: 'Vascular lymphatic organ positioned in the left hypochondrium.',
+    meshNames: ['Spleen'],
+    femaleMeshNames: ['spleen'],
+  },
+  {
+    id: 'kidney_r',
+    name: 'Right Kidney',
+    region: 'Abdominal',
+    location: 'Right retroperitoneal space (slightly lower than the left kidney due to the liver)',
+    mainFunction: 'Filters plasma, balances electrolytes and fluid volume, and drains urine to the ureter.',
+    description: 'Bean-shaped renal organ paired with its renal pelvis, right ureter, and suprarenal gland.',
+    meshNames: ['Kidney.r', 'Renal pelvis.r', 'Ureter.r'],
+    femaleMeshNames: ['kidney_r', 'ureter_r'],
+    detailPackUrl: '/models/organs/organ_kidneys.glb',
+    detailFilter: 'right',
+  },
+  {
+    id: 'kidney_l',
+    name: 'Left Kidney',
+    region: 'Abdominal',
+    location: 'Left retroperitoneal space at approximately T12–L3 vertebral level',
+    mainFunction: 'Filters plasma, regulates blood pressure (renin), and drains urine to the bladder.',
+    description: 'Left renal parenchyma with renal pelvis and left ureter.',
+    meshNames: ['Kidney.l', 'Renal pelvis.l', 'Ureter.l'],
+    femaleMeshNames: ['kidney_l', 'ureter_l'],
+    detailPackUrl: '/models/organs/organ_kidneys.glb',
+    detailFilter: 'left',
+  },
+  {
+    id: 'small_intestine',
+    name: 'Small Intestine',
+    region: 'Abdominal',
+    location: 'Central and lower abdominal cavity framed by the large intestine',
+    mainFunction: 'Primary site of enzymatic digestion and nutrient/medication absorption.',
+    description: 'Comprises the C-shaped duodenum and coiled jejunum-ileum segments.',
+    meshNames: ['Duodenum', 'Jejunum'],
+    femaleMeshNames: ['small_intestine'],
+    detailPackUrl: '/models/organs/organ_intestine.glb',
+    detailFilter: 'small_intestine',
+  },
+  {
+    id: 'large_intestine',
+    name: 'Large Intestine',
+    region: 'Abdominal',
+    location: 'Peripheral abdominal frame from right iliac fossa to pelvic sigmoid colon',
+    mainFunction: 'Absorbs water and electrolytes and compacts indigestible residue.',
+    description: 'Ascending, transverse, descending, and sigmoid colon segments plus vermiform appendix.',
+    meshNames: ['Ascending colon', 'Transverse colon', 'Descending colon', 'Sigmoid colon', 'Vermiform appendix'],
+    femaleMeshNames: ['colon', 'appendix'],
+    detailPackUrl: '/models/organs/organ_intestine.glb',
+    detailFilter: 'large_intestine',
+  },
+  {
+    id: 'bladder',
+    name: 'Urinary Bladder',
+    region: 'Pelvic',
+    location: 'Anterior pelvic cavity posterior to the pubic symphysis',
+    mainFunction: 'Stores urine from both ureters and expels it via the urethra.',
+    description: 'Distensible muscular pelvic reservoir with urethral outlet.',
+    meshNames: ['Urinary bladder', 'Urethra'],
+    femaleMeshNames: ['bladder'],
+    detailPackUrl: '/models/organs/organ_bladder.glb',
+    detailFilter: 'all',
+  },
+  {
+    id: 'uterus',
+    name: 'Uterus & Cervix',
+    region: 'Pelvic',
+    location: 'Midline pelvic cavity superior-posterior to the urinary bladder and anterior to the rectum',
+    mainFunction: 'Houses and nourishes a developing embryo/fetus; contracts during childbirth and menstruation.',
+    description: 'Hollow muscular pelvic organ (fundus, body, and inferior cervix opening into the vagina).',
+    meshNames: [],
+    femaleMeshNames: ['uterus', 'cervix@f', 'uterus@f'],
+  },
+  {
+    id: 'ovary_l',
+    name: 'Left Ovary',
+    region: 'Pelvic',
+    location: 'Left ovarian fossa on the lateral pelvic wall near the fimbriated end of the left fallopian tube',
+    mainFunction: 'Produces oocytes (ova) and secretes estrogen and progesterone.',
+    description: 'Left female gonad suspended by the suspensory and ovarian ligaments.',
+    meshNames: [],
+    femaleMeshNames: ['ovary_l', 'ovary.l@f'],
+  },
+  {
+    id: 'ovary_r',
+    name: 'Right Ovary',
+    region: 'Pelvic',
+    location: 'Right ovarian fossa on the lateral pelvic wall near the right fallopian tube',
+    mainFunction: 'Produces oocytes (ova) and secretes estrogen and progesterone.',
+    description: 'Right female gonad suspended within the true pelvis.',
+    meshNames: [],
+    femaleMeshNames: ['ovary_r', 'ovary.r@f'],
+  },
+  {
+    id: 'fallopian_tubes',
+    name: 'Fallopian Tubes',
+    region: 'Pelvic',
+    location: 'Extending bilaterally from the superior uterine cornua toward the left and right ovaries',
+    mainFunction: 'Captures released oocytes and transports them (or a fertilized zygote) to the uterine cavity.',
+    description: 'Paired fibromuscular uterine tubes with fimbriated infundibula adjacent to each ovary.',
+    meshNames: [],
+    femaleMeshNames: ['fallopian_tubes', 'uterine-tube.l@f', 'uterine-tube.r@f'],
+  },
+  {
+    id: 'vagina',
+    name: 'Vagina',
+    region: 'Pelvic',
+    location: 'Pelvic floor canal extending from the uterine cervix to the vestibule, between bladder and rectum',
+    mainFunction: 'Serves as the fibromuscular canal for menstrual outflow, intercourse, and childbirth.',
+    description: 'Elastic fibromuscular pelvic canal continuous superiorly with the uterine cervix.',
+    meshNames: [],
+    femaleMeshNames: ['vagina', 'vagina@f'],
+  },
+  {
+    id: 'breast_l',
+    name: 'Left Mammary Gland',
+    region: 'Thoracic',
+    location: 'Left anterior thoracic wall overlying the pectoralis major muscle',
+    mainFunction: 'Produces and secretes milk via lactiferous ducts.',
+    description: 'Glandular and adipose mammary tissue on the left anterior chest.',
+    meshNames: [],
+    femaleMeshNames: ['breast_l', 'breast.l@f', 'mammary-gland.l@f'],
+  },
+  {
+    id: 'breast_r',
+    name: 'Right Mammary Gland',
+    region: 'Thoracic',
+    location: 'Right anterior thoracic wall overlying the pectoralis major muscle',
+    mainFunction: 'Produces and secretes milk via lactiferous ducts.',
+    description: 'Glandular and adipose mammary tissue on the right anterior chest.',
+    meshNames: [],
+    femaleMeshNames: ['breast_r', 'breast.r@f', 'mammary-gland.r@f'],
+  },
+  {
+    id: 'brain',
+    name: 'Brain',
+    region: 'Neck',
+    location: 'Cranial cavity enclosed by the skull vault',
+    mainFunction: 'Central nervous system command center for cognition, sensation, motor control, and homeostasis.',
+    description: 'Cerebrum, cerebellum, and brainstem.',
+    meshNames: [],
+    femaleMeshNames: ['brain', 'cerebellum', 'brainstem'],
+    detailPackUrl: '/models/organs/organ_brain.glb',
+    detailFilter: 'all',
+  },
+  {
+    id: 'thyroid',
+    name: 'Thyroid Gland',
+    region: 'Neck',
+    location: 'Anterior neck wrapping around the upper trachea below the larynx',
+    mainFunction: 'Produces thyroid hormones regulating basal metabolic rate and thermogenesis.',
+    description: 'Butterfly-shaped endocrine gland in the anterior cervical region.',
+    meshNames: ['Thyroid gland'],
+    detailPackUrl: '/models/organs/organ_thyroid.glb',
+    detailFilter: 'all',
+  },
+];
+
+export function findOrganGroupByMesh(meshName: string | null): OrganGroupSpec | null {
+  if (!meshName) return null;
+  const key = canon(meshName);
+  for (const grp of ORGAN_GROUPS) {
+    if (
+      grp.meshNames.some((m) => canon(m) === key) ||
+      grp.femaleMeshNames?.some((m) => canon(m) === key)
+    ) {
+      return grp;
+    }
+  }
+  return null;
+}

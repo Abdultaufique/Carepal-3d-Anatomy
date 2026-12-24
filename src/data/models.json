@@ -1,0 +1,92 @@
+[
+  {
+    "id": "generic-adult",
+    "name": "Generic Patient",
+    "subtitle": "Standard anatomical reference",
+    "glbUrl": null,
+    "scale": [1, 1, 1],
+    "heightCm": 172,
+    "accentTint": "#1E88FF",
+    "proceduralProportions": {
+      "shoulderWidth": 1.0,
+      "hipWidth": 1.0,
+      "torsoHeight": 1.0,
+      "headScale": 1.0
+    }
+  },
+  {
+    "id": "male-adult",
+    "name": "Male Profile",
+    "subtitle": "Broader thoracic frame",
+    "glbUrl": null,
+    "scale": [1.03, 1.03, 1.03],
+    "heightCm": 178,
+    "accentTint": "#38BDF8",
+    "proceduralProportions": {
+      "shoulderWidth": 1.12,
+      "hipWidth": 0.96,
+      "torsoHeight": 1.04,
+      "headScale": 1.0
+    }
+  },
+  {
+    "id": "female-adult",
+    "name": "Female Profile",
+    "subtitle": "Open Anatomy 3D Female Reference (CC BY 4.0)",
+    "glbUrl": "/models/female/anatomy-female.glb",
+    "scale": [0.97, 0.97, 0.97],
+    "heightCm": 165,
+    "accentTint": "#818CF8",
+    "proceduralProportions": {
+      "shoulderWidth": 0.92,
+      "hipWidth": 1.06,
+      "torsoHeight": 0.96,
+      "headScale": 0.98
+    }
+  },
+  {
+    "id": "pediatric-child",
+    "name": "Pediatric Profile",
+    "subtitle": "Compact pediatric proportions",
+    "glbUrl": null,
+    "scale": [0.78, 0.78, 0.78],
+    "heightCm": 128,
+    "accentTint": "#34D399",
+    "proceduralProportions": {
+      "shoulderWidth": 0.82,
+      "hipWidth": 0.82,
+      "torsoHeight": 0.84,
+      "headScale": 1.12
+    }
+  },
+  {
+    "id": "light-athletic",
+    "name": "Athletic Scan",
+    "subtitle": "High-contrast clinical preset",
+    "glbUrl": null,
+    "scale": [1.01, 1.01, 1.01],
+    "heightCm": 176,
+    "accentTint": "#22D3EE",
+    "proceduralProportions": {
+      "shoulderWidth": 1.1,
+      "hipWidth": 0.94,
+      "torsoHeight": 1.02,
+      "headScale": 0.99
+    }
+  },
+  {
+    "id": "light-senior",
+    "name": "Senior Care",
+    "subtitle": "CarePal elder-care preset",
+    "glbUrl": null,
+    "scale": [0.98, 0.96, 0.98],
+    "heightCm": 168,
+    "accentTint": "#F59E0B",
+    "proceduralProportions": {
+      "shoulderWidth": 0.96,
+      "hipWidth": 1.02,
+      "torsoHeight": 0.95,
+      "headScale": 1.0
+    }
+  }
+]

@@ -1,0 +1,63 @@
+{
+  "id": "asthma",
+  "title": "Asthma (Bronchial Airway Flare)",
+  "category": "Respiratory",
+  "severityBadge": "Airway Response",
+  "summary": "Visualizes bronchial smooth-muscle constriction reducing SpO2 and how inhaled bronchodilators rapidly open airways.",
+  "primaryOrgans": ["lungs"],
+  "hotspotPosition": [-0.1, 1.32, 0.04],
+  "stages": [
+    {
+      "day": 1,
+      "title": "Bronchospasm & Wheezing",
+      "description": "Airway narrowing reduces alveolar airflow and lowers SpO2.",
+      "organHighlight": ["lungs"],
+      "painLevel": 55,
+      "recoveryPercent": 20
+    },
+    {
+      "day": 2,
+      "title": "Bronchodilation Phase",
+      "description": "Inhaled therapy relaxes bronchial smooth muscle within 5–15 minutes.",
+      "organHighlight": ["lungs"],
+      "painLevel": 25,
+      "recoveryPercent": 72
+    },
+    {
+      "day": 4,
+      "title": "Clear Airway Recovery",
+      "description": "Inflammation subsides and resting SpO2 stabilizes at 97–99%.",
+      "organHighlight": ["lungs"],
+      "painLevel": 8,
+      "recoveryPercent": 95
+    }
+  ],
+  "treatments": [
+    {
+      "id": "bronchodilator",
+      "label": "Inhaled Bronchodilator (Generic)",
+      "description": "Rapidly relaxes airway smooth muscle to restore airflow.",
+      "recoveryBoost": 1.55,
+      "painReduction": 40
+    },
+    {
+      "id": "trigger-avoidance",
+      "label": "Trigger Avoidance & Upright Posture",
+      "description": "Sitting upright maximizes diaphragmatic expansion.",
+      "recoveryBoost": 1.15,
+      "painReduction": 15
+    }
+  ],
+  "redFlags": [
+    "SpO2 dropping below 90% or bluish lips/fingernails",
+    "Inability to speak full sentences due to breathlessness",
+    "Rescue inhaler not relieving symptoms"
+  ],
+  "graphSeries": [
+    { "day": "0m", "withTreatmentRecovery": 15, "withoutTreatmentRecovery": 15, "withTreatmentPain": 60, "withoutTreatmentPain": 60 },
+    { "day": "15m", "withTreatmentRecovery": 65, "withoutTreatmentRecovery": 22, "withTreatmentPain": 28, "withoutTreatmentPain": 58 },
+    { "day": "1h", "withTreatmentRecovery": 84, "withoutTreatmentRecovery": 32, "withTreatmentPain": 15, "withoutTreatmentPain": 52 },
+    { "day": "24h", "withTreatmentRecovery": 95, "withoutTreatmentRecovery": 55, "withTreatmentPain": 8, "withoutTreatmentPain": 38 }
+  ],
+  "timelineDisclaimer": "Illustrative airway recovery curve. Acute breathing distress requires immediate medical care."
+}

@@ -1,0 +1,90 @@
+{
+  "id": "kidney-stone",
+  "title": "Kidney Stone (Nephrolithiasis)",
+  "category": "Renal & Urology",
+  "severityBadge": "Flagship Interactive Case",
+  "summary": "Simulates a calcium stone traveling from the right kidney through the ureter into the bladder. Adjust stone size, daily water intake, and medication class to observe passage range, urine flow, and pain trends.",
+  "primaryOrgans": ["kidney_R", "ureter_R", "bladder"],
+  "hotspotPosition": [-0.09, 1.05, -0.02],
+  "isFlagship": true,
+  "defaultParams": {
+    "stoneSizeMm": 4,
+    "waterIntakeL": 2.5,
+    "medicationClass": "alpha-blocker"
+  },
+  "stages": [
+    {
+      "day": 1,
+      "title": "Renal Pelvis / Upper Ureter",
+      "description": "Stone enters the ureteropelvic junction, causing intermittent flank discomfort.",
+      "organHighlight": ["kidney_R"],
+      "painLevel": 68,
+      "recoveryPercent": 15,
+      "stoneProgress": 0.1
+    },
+    {
+      "day": 3,
+      "title": "Mid-Ureteral Transit",
+      "description": "Hydration and smooth-muscle relaxation help propel the stone downward along the ureter.",
+      "organHighlight": ["ureter_R"],
+      "painLevel": 76,
+      "recoveryPercent": 42,
+      "stoneProgress": 0.45
+    },
+    {
+      "day": 6,
+      "title": "Ureterovesical Junction",
+      "description": "Narrowest passage before entering the bladder; urinary frequency may increase.",
+      "organHighlight": ["ureter_R", "bladder"],
+      "painLevel": 58,
+      "recoveryPercent": 72,
+      "stoneProgress": 0.78
+    },
+    {
+      "day": 9,
+      "title": "Bladder Entry & Clearance",
+      "description": "Once inside the bladder, acute ureteral colic typically subsides prior to exit.",
+      "organHighlight": ["bladder"],
+      "painLevel": 18,
+      "recoveryPercent": 96,
+      "stoneProgress": 1.0
+    }
+  ],
+  "treatments": [
+    {
+      "id": "hydration-only",
+      "label": "High Hydration (2.5–3.0 L/day)",
+      "description": "Increases urine flow velocity to flush small stones naturally.",
+      "recoveryBoost": 1.2,
+      "painReduction": 10
+    },
+    {
+      "id": "alpha-blocker",
+      "label": "Alpha-Blocker (Generic Class)",
+      "description": "Relaxes ureteral smooth muscle to ease stone passage.",
+      "recoveryBoost": 1.45,
+      "painReduction": 22
+    },
+    {
+      "id": "painkiller",
+      "label": "Analgesic / NSAID Class",
+      "description": "Reduces ureteral spasm and acute flank pain during transit.",
+      "recoveryBoost": 1.15,
+      "painReduction": 38
+    }
+  ],
+  "redFlags": [
+    "Fever or chills (possible obstructed infection)",
+    "Severe, uncontrollable flank or abdominal pain",
+    "Visible blood in urine or inability to pass urine",
+    "Persistent nausea or vomiting preventing hydration"
+  ],
+  "graphSeries": [
+    { "day": "Day 1", "withTreatmentRecovery": 18, "withoutTreatmentRecovery": 10, "withTreatmentPain": 62, "withoutTreatmentPain": 78 },
+    { "day": "Day 3", "withTreatmentRecovery": 45, "withoutTreatmentRecovery": 22, "withTreatmentPain": 54, "withoutTreatmentPain": 82 },
+    { "day": "Day 5", "withTreatmentRecovery": 70, "withoutTreatmentRecovery": 36, "withTreatmentPain": 38, "withoutTreatmentPain": 75 },
+    { "day": "Day 7", "withTreatmentRecovery": 88, "withoutTreatmentRecovery": 50, "withTreatmentPain": 22, "withoutTreatmentPain": 64 },
+    { "day": "Day 10", "withTreatmentRecovery": 98, "withoutTreatmentRecovery": 66, "withTreatmentPain": 8, "withoutTreatmentPain": 48 }
+  ],
+  "timelineDisclaimer": "Illustrative educational range only. Small stones (<5 mm) often pass in days to ~2–3 weeks; larger stones (>=6 mm) frequently require urological evaluation."
+}
