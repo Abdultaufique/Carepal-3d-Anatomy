@@ -5,7 +5,9 @@ import { fileURLToPath } from 'node:url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const DEFAULT_DB_PATH = path.resolve(__dirname, '../../data/carepal.sqlite');
-const MIGRATIONS_DIR = path.resolve(__dirname, 'migrations');
+const MIGRATIONS_DIR = fs.existsSync(path.resolve(__dirname, 'migrations'))
+  ? path.resolve(__dirname, 'migrations')
+  : path.resolve(process.cwd(), 'server/database/migrations');
 
 export function resolveDbPath(customPath?: string): string {
   if (customPath) return path.resolve(customPath);
