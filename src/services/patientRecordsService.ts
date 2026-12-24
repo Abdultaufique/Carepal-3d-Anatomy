@@ -62,6 +62,10 @@ async function apiRequest<T>(url: string, init?: RequestInit): Promise<T> {
       ...(init?.headers ?? {}),
     },
   });
+  const contentType = res.headers.get('content-type') || '';
+  if (!contentType.includes('application/json')) {
+    throw new Error(`API unavailable (received ${res.status} non-JSON response).`);
+  }
   const body = (await res.json().catch(() => ({}))) as { error?: string };
   if (!res.ok) {
     throw new Error(body.error || `Request failed (${res.status})`);

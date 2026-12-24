@@ -32,6 +32,10 @@ function buildHeaders(actor: ClinicalActorHeaders = DEFAULT_ACTOR, json = true):
 }
 
 async function parseJsonOrThrow<T>(res: Response): Promise<T> {
+  const contentType = res.headers.get('content-type') || '';
+  if (!contentType.includes('application/json')) {
+    throw new Error(`API unavailable (received ${res.status} non-JSON response).`);
+  }
   const data = await res.json().catch(() => ({}));
   if (!res.ok) {
     throw new Error((data as { error?: string }).error || `Request failed (${res.status})`);
