@@ -1,18 +1,18 @@
 import type { IncomingMessage, ServerResponse } from 'node:http';
-import { createApp } from '../server/app';
-import { createDatabaseConnection, resolveDbPath } from '../server/database/db';
 
-let cachedApp: ReturnType<typeof createApp> | null = null;
+let cachedApp: ((req: IncomingMessage, res: ServerResponse) => unknown) | null = null;
 
-function getApp() {
+async function getApp() {
   if (!cachedApp) {
+    const { createApp } = await import('../server/app');
+    const { createDatabaseConnection, resolveDbPath } = await import('../server/database/db');
     const db = createDatabaseConnection(resolveDbPath());
-    cachedApp = createApp(db);
+    cachedApp = createApp(db) as unknown as (req: IncomingMessage, res: ServerResponse) => unknown;
   }
   return cachedApp;
 }
 
-export default function handler(req: IncomingMessage, res: ServerResponse) {
+export default async function handler(req: IncomingMessage, res: ServerResponse) {
   try {
     if (req.url) {
       const parsed = new URL(req.url, 'http://localhost');
@@ -23,8 +23,8 @@ export default function handler(req: IncomingMessage, res: ServerResponse) {
         req.url = `/api/${subPath.replace(/^\/+/, '')}${qs ? `?${qs}` : ''}`;
       }
     }
-    const app = getApp();
-    return app(req as Parameters<typeof app>[0], res as Parameters<typeof app>[1]);
+    const app = await getApp();
+    return app(req, res);
   } catch (err) {
     const msg = err instanceof Error ? err.message : 'Server initialization error';
     res.statusCode = 500;

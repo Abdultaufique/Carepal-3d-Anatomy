@@ -1,8 +1,10 @@
-import Database from 'better-sqlite3';
 import fs from 'node:fs';
+import { createRequire } from 'node:module';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import type Database from 'better-sqlite3';
 
+const require = createRequire(import.meta.url);
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const DEFAULT_DB_PATH = path.resolve(__dirname, '../../data/carepal.sqlite');
 const MIGRATIONS_DIR = fs.existsSync(path.resolve(__dirname, 'migrations'))
@@ -23,6 +25,48 @@ export function resolveDbPath(customPath?: string): string {
   }
   if (process.env.VERCEL) return '/tmp/carepal.sqlite';
   return path.resolve(DEFAULT_DB_PATH);
+}
+
+function openSqliteWithFallback(dbPath: string): Database.Database {
+  if (!process.env.VERCEL) {
+    try {
+      const BetterSqlite3 = require('better-sqlite3') as typeof Database;
+      return new BetterSqlite3(dbPath);
+    } catch {
+      // Fall back to built-in node:sqlite (Node 22.5+ / 26.x)
+    }
+  }
+
+  const { DatabaseSync } = require('node:sqlite') as {
+    DatabaseSync: new (path: string) => {
+      exec: (sql: string) => void;
+      prepare: (sql: string) => unknown;
+      close: () => void;
+    };
+  };
+  const nativeDb = new DatabaseSync(dbPath) as unknown as Record<string, unknown>;
+  nativeDb.name = dbPath;
+  nativeDb.pragma = (pragmaSql: string) => {
+    (nativeDb.exec as (s: string) => void)(`PRAGMA ${pragmaSql};`);
+  };
+  nativeDb.transaction = <T extends (...args: unknown[]) => unknown>(fn: T) => {
+    return (...args: unknown[]) => {
+      (nativeDb.exec as (s: string) => void)('BEGIN');
+      try {
+        const result = fn(...args);
+        (nativeDb.exec as (s: string) => void)('COMMIT');
+        return result;
+      } catch (err) {
+        try {
+          (nativeDb.exec as (s: string) => void)('ROLLBACK');
+        } catch {
+          // ignore rollback error
+        }
+        throw err;
+      }
+    };
+  };
+  return nativeDb as unknown as Database.Database;
 }
 
 export function runMigrations(db: Database.Database): void {
@@ -71,7 +115,7 @@ export function createDatabaseConnection(customPath?: string): Database.Database
   const dbPath = resolveDbPath(customPath);
   fs.mkdirSync(path.dirname(dbPath), { recursive: true });
 
-  const db = new Database(dbPath);
+  const db = openSqliteWithFallback(dbPath);
   db.pragma('journal_mode = WAL');
   db.pragma('foreign_keys = ON');
   runMigrations(db);
