@@ -1,0 +1,411 @@
+{
+ "heart": {
+  "file": "organ_heart.glb",
+  "parts": [
+   "Anterior interventricular artery",
+   "Aortic arch",
+   "Ascending aorta",
+   "Brachiocephalic trunk",
+   "Circumflex artery of heart",
+   "Coronary sinus",
+   "Great cardiac vein",
+   "Left atrium",
+   "Left coronary artery",
+   "Left pulmonary artery",
+   "Left ventricle",
+   "Middle cardiac vein",
+   "Pulmonary trunk",
+   "Right atrium",
+   "Right coronary artery",
+   "Right pulmonary artery",
+   "Right ventricle",
+   "Superior vena cava"
+  ],
+  "world_center_yup": [
+   0.025893524289131165,
+   1.325752854347229,
+   0.019114214926958084
+  ],
+  "size_yup": [
+   0.1279384344816208,
+   0.1780402660369873,
+   0.1242828443646431
+  ]
+ },
+ "lungs": {
+  "file": "organ_lungs.glb",
+  "parts": [
+   "(Anteromedial basal segmental bronchus of left lung)",
+   "Anterior basal segmental bronchus of left lung (BVIII)",
+   "Anterior basal segmental bronchus of right lung (BVIII)",
+   "Anterior segmental bronchus of left lung (BIII)",
+   "Anterior segmental bronchus of right lung (BIII)",
+   "Apical segmental bronchus of right lung (BI)",
+   "Apicoposterior segmental bronchus of left lung (BI+BII)",
+   "Inferior lingular segmental bronchus of left lung (BV)",
+   "Inferior lobe of left lung",
+   "Inferior lobe of right lung",
+   "Lateral basal segmental bronchus of left lung (BIX)",
+   "Lateral basal segmental bronchus of right lung (BIX)",
+   "Lateral segmental bronchus of right lung (BIV)",
+   "Left main bronchus",
+   "Medial basal segmental bronchus of left lung (BVII)",
+   "Medial basal segmental bronchus of right lung (BVII)",
+   "Medial segmental bronchus of right lung (BV)",
+   "Middle lobe of right lung",
+   "Posterior basal segmental bronchus of left lung (BX)",
+   "Posterior basal segmental bronchus of right lung (BX)",
+   "Posterior segmental bronchus of right lung (BII)",
+   "Right main bronchus",
+   "Superior lingular segmental bronchus of left lung (BIV)",
+   "Superior lobe of left lung",
+   "Superior lobe of right lung",
+   "Superior segmental bronchus of left lung (BVI)",
+   "Superior segmental bronchus of right lung (BVI)",
+   "Trachea"
+  ],
+  "world_center_yup": [
+   -0.0006414651870727539,
+   1.31377375125885,
+   0.009615637362003326
+  ],
+  "size_yup": [
+   0.2609799802303314,
+   0.29358530044555664,
+   0.18571732938289642
+  ]
+ },
+ "brain": {
+  "file": "organ_brain.glb",
+  "parts": [
+   "Amygdaloid body.l",
+   "Amygdaloid body.r",
+   "Angular gyrus.l",
+   "Angular gyrus.r",
+   "Anterior quadrangular lobule.l",
+   "Anterior quadrangular lobule.r",
+   "Aqueduct of midbrain",
+   "Base of peduncle.l",
+   "Base of peduncle.r",
+   "Biventral lobule.l",
+   "Biventral lobule.r",
+   "Central lobule",
+   "Cingulate gyrus (Posteroventral part*).l",
+   "Cingulate gyrus (Posteroventral part*).r",
+   "Corpus callosum",
+   "Culmen",
+   "Cuneus.l",
+   "Cuneus.r",
+   "Declive",
+   "Flocculus.l",
+   "Flocculus.r",
+   "Folium of vermis",
+   "Fornix.l",
+   "Fornix.r",
+   "Globus pallidus.l",
+   "Globus pallidus.r",
+   "Gracile lobule.l",
+   "Gracile lobule.r",
+   "Habenula",
+   "Hippocampus.l",
+   "Hippocampus.r",
+   "Hypothalamus",
+   "Inferior colliculus.l",
+   "Inferior colliculus.r",
+   "Inferior semilunar lobule.l",
+   "Inferior semilunar lobule.r",
+   "Inferior temporal gyrus.l",
+   "Inferior temporal gyrus.r",
+   "Insula (Subcentral gyrus and ant. and post. sulci*).l",
+   "Insula (Subcentral gyrus and ant. and post. sulci*).r",
+   "Interpeduncular fossa.l",
+   "Interpeduncular fossa.r",
+   "Lat_Fis-ant-Horizont.l",
+   "Lat_Fis-ant-Horizont.r",
+   "Lat_Fis-ant-Vertical.l",
+   "Lat_Fis-ant-Vertical.r",
+   "Lat_Fis-post.l",
+   "Lat_Fis-post.r",
+   "Lateral geniculate body.l",
+   "Lateral geniculate body.r",
+   "Lateral occipital gyrus (Middle occipital gyrus*).l",
+   "Lateral occipital gyrus (Middle occipital gyrus*).r",
+   "Lateral occipitotemporal gyrus.l",
+   "Lateral occipitotemporal gyrus.r",
+   "Lingual gyrus.l",
+   "Lingual gyrus.r",
+   "Lingula of cerebellum",
+   "Mamillary body.l",
+   "Mamillary body.r",
+   "Medial geniculate body.l",
+   "Medial geniculate body.r",
+   "Medial occipitotemporal gyrus (Parahippocampal*).l",
+   "Medial occipitotemporal gyrus (Parahippocampal*).r",
+   "Medulla oblongata.l",
+   "Midbrain.l",
+   "Midbrain.r",
+   "Middle frontal gyrus.l",
+   "Middle frontal gyrus.r",
+   "Middle temporal gyrus.l",
+   "Middle temporal gyrus.r",
+   "Nodule of vermis",
+   "Occipital pole.l",
+   "Occipital pole.r",
+   "Olive.l",
+   "Olive.r",
+   "Opercular part of inferior frontal gyrus.l",
+   "Opercular part of inferior frontal gyrus.r",
+   "Optic chiasm.l",
+   "Optic chiasm.r",
+   "Orbital gyri.l",
+   "Orbital gyri.r",
+   "Orbital part of  inferior frontal gyrus.l",
+   "Orbital part of  inferior frontal gyrus.r",
+   "Orbital sulci (H-shaped orbital sulci*).l",
+   "Orbital sulci (H-shaped orbital sulci*).r",
+   "Peduncle of flocculus.l",
+   "Peduncle of flocculus.r",
+   "Pons.l",
+   "Pons.r",
+   "Postcentral gyrus.l",
+   "Postcentral gyrus.r",
+   "Posterior quadrangular lobule.l",
+   "Posterior quadrangular lobule.r",
+   "Precentral gyrus.l",
+   "Precentral gyrus.r",
+   "Precuneus.l",
+   "Precuneus.r",
+   "Putamen.l",
+   "Putamen.r",
+   "Pyramid of medulla oblongata.l",
+   "Pyramid of medulla oblongata.r",
+   "Pyramis of vermis",
+   "Septal nuclei",
+   "Septum pellucidum",
+   "Straight gyrus (Gyrus rectus).l",
+   "Straight gyrus (Gyrus rectus).r",
+   "Stria medullaris thalami.l",
+   "Stria medullaris thalami.r",
+   "Stria terminalis.l",
+   "Stria terminalis.r",
+   "Superior cerebellar peduncle.l",
+   "Superior cerebellar peduncle.r",
+   "Superior colliculus.l",
+   "Superior colliculus.r",
+   "Superior frontal gyrus.l",
+   "Superior frontal gyrus.r",
+   "Superior occipital gyri.l",
+   "Superior occipital gyri.r",
+   "Superior parietal lobule.l",
+   "Superior parietal lobule.r",
+   "Superior semilunar lobule.l",
+   "Superior semilunar lobule.r",
+   "Superior temporal gyrus (Lateral part).l",
+   "Superior temporal gyrus (Lateral part).r",
+   "Supramarginal gyrus.l",
+   "Supramarginal gyrus.r",
+   "Temporal plane.l",
+   "Temporal plane.r",
+   "Temporal pole.l",
+   "Temporal pole.r",
+   "Thalamus.l",
+   "Thalamus.r",
+   "Tonsil of cerebellum.l",
+   "Tonsil of cerebellum.r",
+   "Transverse temporal gyri.l",
+   "Transverse temporal gyri.r",
+   "Triangular part of inferior frontal gyrus.l",
+   "Triangular part of inferior frontal gyrus.r",
+   "Tuber of vermis",
+   "Uvula of vermis",
+   "Vestibular nuclei.l",
+   "Vestibular nuclei.r",
+   "White matter of telencephalon.l",
+   "White matter of telencephalon.r",
+   "Wing of central lobule.l",
+   "Wing of central lobule.r"
+  ],
+  "world_center_yup": [
+   1.4901161193847656e-08,
+   1.618991196155548,
+   -0.008798986673355103
+  ],
+  "size_yup": [
+   0.1377735435962677,
+   0.1603792905807495,
+   0.1806660294532776
+  ]
+ },
+ "eye": {
+  "file": "organ_eye.glb",
+  "parts": [
+   "Cornea.l",
+   "Iris.l",
+   "Lens.l",
+   "Optic nerve (II).l",
+   "Retina.l",
+   "Sclera.l",
+   "Vitreous body.l"
+  ],
+  "world_center_yup": [
+   0.02181519754230976,
+   1.5935560464859009,
+   0.04851796664297581
+  ],
+  "size_yup": [
+   0.043713029474020004,
+   0.031949520111083984,
+   0.05926428362727165
+  ]
+ },
+ "kidneys": {
+  "file": "organ_kidneys.glb",
+  "parts": [
+   "Anterior branch of renal artery.l",
+   "Anterior branch of renal artery.r",
+   "Inferior suprarenal artery.l",
+   "Inferior suprarenal artery.r",
+   "Intrarenal veins of left kidney",
+   "Intrarenal veins of right kidney",
+   "Kidney.l",
+   "Kidney.r",
+   "Left renal artery",
+   "Left renal vein",
+   "Posterior branch of renal artery.l",
+   "Posterior branch of renal artery.r",
+   "Renal pelvis.l",
+   "Renal pelvis.r",
+   "Right renal artery",
+   "Right renal vein",
+   "Suprarenal gland.l",
+   "Suprarenal gland.r",
+   "Ureter.l",
+   "Ureter.r"
+  ],
+  "world_center_yup": [
+   0.0014038123190402985,
+   1.0265255272388458,
+   -0.0014945510774850845
+  ],
+  "size_yup": [
+   0.17795851081609726,
+   0.31294602155685425,
+   0.07412251457571983
+  ]
+ },
+ "liver": {
+  "file": "organ_liver.glb",
+  "parts": [
+   "Gallbladder",
+   "Hepatic portal vein",
+   "Liver"
+  ],
+  "world_center_yup": [
+   -0.011380340903997421,
+   1.1745275855064392,
+   0.02285325899720192
+  ],
+  "size_yup": [
+   0.2066921517252922,
+   0.166267991065979,
+   0.15315861254930496
+  ]
+ },
+ "stomach": {
+  "file": "organ_stomach.glb",
+  "parts": [
+   "Duodenum",
+   "Oesophagus",
+   "Stomach"
+  ],
+  "world_center_yup": [
+   0.019899439066648483,
+   1.1570096015930176,
+   0.033650459721684456
+  ],
+  "size_yup": [
+   0.1710471585392952,
+   0.22426509857177734,
+   0.11034759506583214
+  ]
+ },
+ "pancreas": {
+  "file": "organ_pancreas.glb",
+  "parts": [
+   "Duodenum",
+   "Pancreas",
+   "Spleen"
+  ],
+  "world_center_yup": [
+   0.024121958762407303,
+   1.1207454800605774,
+   0.002713927999138832
+  ],
+  "size_yup": [
+   0.17949219793081284,
+   0.15173685550689697,
+   0.10933012887835503
+  ]
+ },
+ "intestine": {
+  "file": "organ_intestine.glb",
+  "parts": [
+   "Ascending colon",
+   "Descending colon",
+   "Jejunum",
+   "Sigmoid colon",
+   "Transverse colon",
+   "Vermiform appendix"
+  ],
+  "world_center_yup": [
+   0.00022662803530693054,
+   0.9694449603557587,
+   0.004763107746839523
+  ],
+  "size_yup": [
+   0.22810325771570206,
+   0.3313913941383362,
+   0.1530551239848137
+  ]
+ },
+ "bladder": {
+  "file": "organ_bladder.glb",
+  "parts": [
+   "Prostate",
+   "Ureter.l",
+   "Ureter.r",
+   "Urethra",
+   "Urinary bladder"
+  ],
+  "world_center_yup": [
+   0.0023695603013038635,
+   0.9277172982692719,
+   0.02313438057899475
+  ],
+  "size_yup": [
+   0.08639955520629883,
+   0.36559516191482544,
+   0.1292523592710495
+  ]
+ },
+ "thyroid": {
+  "file": "organ_thyroid.glb",
+  "parts": [
+   "Inferior parathyroid gland.l",
+   "Inferior parathyroid gland.r",
+   "Superior parathyroid gland.l",
+   "Superior parathyroid gland.r",
+   "Thyroid gland"
+  ],
+  "world_center_yup": [
+   1.5832483768463135e-08,
+   1.4717181324958801,
+   0.016243419609963894
+  ],
+  "size_yup": [
+   0.048628950491547585,
+   0.03411710262298584,
+   0.04157065786421299
+  ]
+ }
+}

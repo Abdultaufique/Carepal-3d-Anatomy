@@ -1,0 +1,1089 @@
+{
+  "source": "BoneHub/visible-human-3d-models (02_Female, CC BY 4.0)",
+  "doi": "https://doi.org/10.57967/hf/10464",
+  "donorNote": "59-year-old, 157 cm female reference CT subject (rigidly converted mm->m Y-up)",
+  "boneCount": 135,
+  "totalTriangles": 1955540,
+  "bones": [
+    {
+      "name": "Calcaneus.l",
+      "region": "FOOT_LEFT",
+      "side": "Left",
+      "sourceFile": "FOOT_LEFT/CALCANEUS_LEFT.stl",
+      "vertices": 6525,
+      "triangles": 13094
+    },
+    {
+      "name": "Cuboid.l",
+      "region": "FOOT_LEFT",
+      "side": "Left",
+      "sourceFile": "FOOT_LEFT/CUBOID_LEFT.stl",
+      "vertices": 6027,
+      "triangles": 12050
+    },
+    {
+      "name": "Intermediate cuneiform.l",
+      "region": "FOOT_LEFT",
+      "side": "Left",
+      "sourceFile": "FOOT_LEFT/INTERMEDIATE_CUNEIFORM_LEFT.stl",
+      "vertices": 3358,
+      "triangles": 6712
+    },
+    {
+      "name": "Lateral cuneiform.l",
+      "region": "FOOT_LEFT",
+      "side": "Left",
+      "sourceFile": "FOOT_LEFT/LATERAL_CUNEIFORM_LEFT.stl",
+      "vertices": 3766,
+      "triangles": 7528
+    },
+    {
+      "name": "Medial cuneiform.l",
+      "region": "FOOT_LEFT",
+      "side": "Left",
+      "sourceFile": "FOOT_LEFT/MEDIAL_CUNEIFORM_LEFT.stl",
+      "vertices": 4962,
+      "triangles": 9920
+    },
+    {
+      "name": "Metatarsal 1.l",
+      "region": "FOOT_LEFT",
+      "side": "Left",
+      "sourceFile": "FOOT_LEFT/METATARSAL_1_LEFT.stl",
+      "vertices": 8831,
+      "triangles": 17662
+    },
+    {
+      "name": "Metatarsal 2.l",
+      "region": "FOOT_LEFT",
+      "side": "Left",
+      "sourceFile": "FOOT_LEFT/METATARSAL_2_LEFT.stl",
+      "vertices": 5952,
+      "triangles": 11904
+    },
+    {
+      "name": "Metatarsal 3.l",
+      "region": "FOOT_LEFT",
+      "side": "Left",
+      "sourceFile": "FOOT_LEFT/METATARSAL_3_LEFT.stl",
+      "vertices": 5449,
+      "triangles": 10896
+    },
+    {
+      "name": "Metatarsal 4.l",
+      "region": "FOOT_LEFT",
+      "side": "Left",
+      "sourceFile": "FOOT_LEFT/METATARSAL_4_LEFT.stl",
+      "vertices": 5198,
+      "triangles": 10392
+    },
+    {
+      "name": "Metatarsal 5.l",
+      "region": "FOOT_LEFT",
+      "side": "Left",
+      "sourceFile": "FOOT_LEFT/METATARSAL_5_LEFT.stl",
+      "vertices": 5552,
+      "triangles": 11100
+    },
+    {
+      "name": "Navicular.l",
+      "region": "FOOT_LEFT",
+      "side": "Left",
+      "sourceFile": "FOOT_LEFT/NAVICULAR_LEFT.stl",
+      "vertices": 5684,
+      "triangles": 11364
+    },
+    {
+      "name": "Phalange foot 1.l",
+      "region": "FOOT_LEFT",
+      "side": "Left",
+      "sourceFile": "FOOT_LEFT/PHALANGE_FOOT_1_LEFT.stl",
+      "vertices": 6766,
+      "triangles": 13530
+    },
+    {
+      "name": "Phalange foot 2.l",
+      "region": "FOOT_LEFT",
+      "side": "Left",
+      "sourceFile": "FOOT_LEFT/PHALANGE_FOOT_2_LEFT.stl",
+      "vertices": 3724,
+      "triangles": 7444
+    },
+    {
+      "name": "Phalange foot 3.l",
+      "region": "FOOT_LEFT",
+      "side": "Left",
+      "sourceFile": "FOOT_LEFT/PHALANGE_FOOT_3_LEFT.stl",
+      "vertices": 2974,
+      "triangles": 5944
+    },
+    {
+      "name": "Phalange foot 4.l",
+      "region": "FOOT_LEFT",
+      "side": "Left",
+      "sourceFile": "FOOT_LEFT/PHALANGE_FOOT_4_LEFT.stl",
+      "vertices": 2614,
+      "triangles": 5224
+    },
+    {
+      "name": "Phalange foot 5.l",
+      "region": "FOOT_LEFT",
+      "side": "Left",
+      "sourceFile": "FOOT_LEFT/PHALANGE_FOOT_5_LEFT.stl",
+      "vertices": 2670,
+      "triangles": 5336
+    },
+    {
+      "name": "Talus.l",
+      "region": "FOOT_LEFT",
+      "side": "Left",
+      "sourceFile": "FOOT_LEFT/TALUS_LEFT.stl",
+      "vertices": 4110,
+      "triangles": 8230
+    },
+    {
+      "name": "Calcaneus.r",
+      "region": "FOOT_RIGHT",
+      "side": "Right",
+      "sourceFile": "FOOT_RIGHT/CALCANEUS_RIGHT.stl",
+      "vertices": 6740,
+      "triangles": 13536
+    },
+    {
+      "name": "Cuboid.r",
+      "region": "FOOT_RIGHT",
+      "side": "Right",
+      "sourceFile": "FOOT_RIGHT/CUBOID_RIGHT.stl",
+      "vertices": 6005,
+      "triangles": 12006
+    },
+    {
+      "name": "Intermediate cuneiform.r",
+      "region": "FOOT_RIGHT",
+      "side": "Right",
+      "sourceFile": "FOOT_RIGHT/INTERMEDIATE_CUNEIFORM_RIGHT.stl",
+      "vertices": 3106,
+      "triangles": 6208
+    },
+    {
+      "name": "Lateral cuneiform.r",
+      "region": "FOOT_RIGHT",
+      "side": "Right",
+      "sourceFile": "FOOT_RIGHT/LATERAL_CUNEIFORM_RIGHT.stl",
+      "vertices": 3800,
+      "triangles": 7596
+    },
+    {
+      "name": "Medial cuneiform.r",
+      "region": "FOOT_RIGHT",
+      "side": "Right",
+      "sourceFile": "FOOT_RIGHT/MEDIAL_CUNEIFORM_RIGHT.stl",
+      "vertices": 4998,
+      "triangles": 9992
+    },
+    {
+      "name": "Metatarsal 1.r",
+      "region": "FOOT_RIGHT",
+      "side": "Right",
+      "sourceFile": "FOOT_RIGHT/METATARSAL_1_RIGHT.stl",
+      "vertices": 9616,
+      "triangles": 19228
+    },
+    {
+      "name": "Metatarsal 2.r",
+      "region": "FOOT_RIGHT",
+      "side": "Right",
+      "sourceFile": "FOOT_RIGHT/METATARSAL_2_RIGHT.stl",
+      "vertices": 5698,
+      "triangles": 11394
+    },
+    {
+      "name": "Metatarsal 3.r",
+      "region": "FOOT_RIGHT",
+      "side": "Right",
+      "sourceFile": "FOOT_RIGHT/METATARSAL_3_RIGHT.stl",
+      "vertices": 5540,
+      "triangles": 11076
+    },
+    {
+      "name": "Metatarsal 4.r",
+      "region": "FOOT_RIGHT",
+      "side": "Right",
+      "sourceFile": "FOOT_RIGHT/METATARSAL_4_RIGHT.stl",
+      "vertices": 5175,
+      "triangles": 10346
+    },
+    {
+      "name": "Metatarsal 5.r",
+      "region": "FOOT_RIGHT",
+      "side": "Right",
+      "sourceFile": "FOOT_RIGHT/METATARSAL_5_RIGHT.stl",
+      "vertices": 5499,
+      "triangles": 10996
+    },
+    {
+      "name": "Navicular.r",
+      "region": "FOOT_RIGHT",
+      "side": "Right",
+      "sourceFile": "FOOT_RIGHT/NAVICULAR_RIGHT.stl",
+      "vertices": 5501,
+      "triangles": 11000
+    },
+    {
+      "name": "Phalange foot 1.r",
+      "region": "FOOT_RIGHT",
+      "side": "Right",
+      "sourceFile": "FOOT_RIGHT/PHALANGE_FOOT_1_RIGHT.stl",
+      "vertices": 6324,
+      "triangles": 12644
+    },
+    {
+      "name": "Phalange foot 2.r",
+      "region": "FOOT_RIGHT",
+      "side": "Right",
+      "sourceFile": "FOOT_RIGHT/PHALANGE_FOOT_2_RIGHT.stl",
+      "vertices": 3530,
+      "triangles": 7056
+    },
+    {
+      "name": "Phalange foot 3.r",
+      "region": "FOOT_RIGHT",
+      "side": "Right",
+      "sourceFile": "FOOT_RIGHT/PHALANGE_FOOT_3_RIGHT.stl",
+      "vertices": 3276,
+      "triangles": 6548
+    },
+    {
+      "name": "Phalange foot 4.r",
+      "region": "FOOT_RIGHT",
+      "side": "Right",
+      "sourceFile": "FOOT_RIGHT/PHALANGE_FOOT_4_RIGHT.stl",
+      "vertices": 2868,
+      "triangles": 5732
+    },
+    {
+      "name": "Phalange foot 5.r",
+      "region": "FOOT_RIGHT",
+      "side": "Right",
+      "sourceFile": "FOOT_RIGHT/PHALANGE_FOOT_5_RIGHT.stl",
+      "vertices": 2486,
+      "triangles": 4968
+    },
+    {
+      "name": "Talus.r",
+      "region": "FOOT_RIGHT",
+      "side": "Right",
+      "sourceFile": "FOOT_RIGHT/TALUS_RIGHT.stl",
+      "vertices": 4160,
+      "triangles": 8352
+    },
+    {
+      "name": "Capitate.l",
+      "region": "HAND_LEFT",
+      "side": "Left",
+      "sourceFile": "HAND_LEFT/CAPITATE_LEFT.stl",
+      "vertices": 2942,
+      "triangles": 5880
+    },
+    {
+      "name": "Hamate.l",
+      "region": "HAND_LEFT",
+      "side": "Left",
+      "sourceFile": "HAND_LEFT/HAMATE_LEFT.stl",
+      "vertices": 2344,
+      "triangles": 4684
+    },
+    {
+      "name": "Lunate.l",
+      "region": "HAND_LEFT",
+      "side": "Left",
+      "sourceFile": "HAND_LEFT/LUNATE_LEFT.stl",
+      "vertices": 2018,
+      "triangles": 4032
+    },
+    {
+      "name": "Metacarpal 1.l",
+      "region": "HAND_LEFT",
+      "side": "Left",
+      "sourceFile": "HAND_LEFT/METACARPAL_1_LEFT.stl",
+      "vertices": 4215,
+      "triangles": 8426
+    },
+    {
+      "name": "Metacarpal 2.l",
+      "region": "HAND_LEFT",
+      "side": "Left",
+      "sourceFile": "HAND_LEFT/METACARPAL_2_LEFT.stl",
+      "vertices": 5391,
+      "triangles": 10778
+    },
+    {
+      "name": "Metacarpal 3.l",
+      "region": "HAND_LEFT",
+      "side": "Left",
+      "sourceFile": "HAND_LEFT/METACARPAL_3_LEFT.stl",
+      "vertices": 5421,
+      "triangles": 10840
+    },
+    {
+      "name": "Metacarpal 4.l",
+      "region": "HAND_LEFT",
+      "side": "Left",
+      "sourceFile": "HAND_LEFT/METACARPAL_4_LEFT.stl",
+      "vertices": 3718,
+      "triangles": 7432
+    },
+    {
+      "name": "Metacarpal 5.l",
+      "region": "HAND_LEFT",
+      "side": "Left",
+      "sourceFile": "HAND_LEFT/METACARPAL_5_LEFT.stl",
+      "vertices": 3972,
+      "triangles": 7940
+    },
+    {
+      "name": "Phalange hand 1.l",
+      "region": "HAND_LEFT",
+      "side": "Left",
+      "sourceFile": "HAND_LEFT/PHALANGE_HAND_1_LEFT.stl",
+      "vertices": 3741,
+      "triangles": 7482
+    },
+    {
+      "name": "Phalange hand 2.l",
+      "region": "HAND_LEFT",
+      "side": "Left",
+      "sourceFile": "HAND_LEFT/PHALANGE_HAND_2_LEFT.stl",
+      "vertices": 5512,
+      "triangles": 11022
+    },
+    {
+      "name": "Phalange hand 3.l",
+      "region": "HAND_LEFT",
+      "side": "Left",
+      "sourceFile": "HAND_LEFT/PHALANGE_HAND_3_LEFT.stl",
+      "vertices": 6499,
+      "triangles": 12994
+    },
+    {
+      "name": "Phalange hand 4.l",
+      "region": "HAND_LEFT",
+      "side": "Left",
+      "sourceFile": "HAND_LEFT/PHALANGE_HAND_4_LEFT.stl",
+      "vertices": 5823,
+      "triangles": 11642
+    },
+    {
+      "name": "Phalange hand 5.l",
+      "region": "HAND_LEFT",
+      "side": "Left",
+      "sourceFile": "HAND_LEFT/PHALANGE_HAND_5_LEFT.stl",
+      "vertices": 4034,
+      "triangles": 8068
+    },
+    {
+      "name": "Pisiform.l",
+      "region": "HAND_LEFT",
+      "side": "Left",
+      "sourceFile": "HAND_LEFT/PISIFORM_LEFT.stl",
+      "vertices": 1020,
+      "triangles": 2036
+    },
+    {
+      "name": "Scaphoid.l",
+      "region": "HAND_LEFT",
+      "side": "Left",
+      "sourceFile": "HAND_LEFT/SCAPHOID_LEFT.stl",
+      "vertices": 2748,
+      "triangles": 5492
+    },
+    {
+      "name": "Trapezium.l",
+      "region": "HAND_LEFT",
+      "side": "Left",
+      "sourceFile": "HAND_LEFT/TRAPEZIUM_LEFT.stl",
+      "vertices": 2284,
+      "triangles": 4564
+    },
+    {
+      "name": "Trapezoid.l",
+      "region": "HAND_LEFT",
+      "side": "Left",
+      "sourceFile": "HAND_LEFT/TRAPEZOID_LEFT.stl",
+      "vertices": 926,
+      "triangles": 1848
+    },
+    {
+      "name": "Triquetrum.l",
+      "region": "HAND_LEFT",
+      "side": "Left",
+      "sourceFile": "HAND_LEFT/TRIQUETRUM_LEFT.stl",
+      "vertices": 1588,
+      "triangles": 3172
+    },
+    {
+      "name": "Capitate.r",
+      "region": "HAND_RIGHT",
+      "side": "Right",
+      "sourceFile": "HAND_RIGHT/CAPITATE_RIGHT.stl",
+      "vertices": 2802,
+      "triangles": 5600
+    },
+    {
+      "name": "Hamate.r",
+      "region": "HAND_RIGHT",
+      "side": "Right",
+      "sourceFile": "HAND_RIGHT/HAMATE_RIGHT.stl",
+      "vertices": 2328,
+      "triangles": 4652
+    },
+    {
+      "name": "Lunate.r",
+      "region": "HAND_RIGHT",
+      "side": "Right",
+      "sourceFile": "HAND_RIGHT/LUNATE_RIGHT.stl",
+      "vertices": 2006,
+      "triangles": 4008
+    },
+    {
+      "name": "Metacarpal 1.r",
+      "region": "HAND_RIGHT",
+      "side": "Right",
+      "sourceFile": "HAND_RIGHT/METACARPAL_1_RIGHT.stl",
+      "vertices": 4183,
+      "triangles": 8364
+    },
+    {
+      "name": "Metacarpal 2.r",
+      "region": "HAND_RIGHT",
+      "side": "Right",
+      "sourceFile": "HAND_RIGHT/METACARPAL_2_RIGHT.stl",
+      "vertices": 5417,
+      "triangles": 10832
+    },
+    {
+      "name": "Metacarpal 3.r",
+      "region": "HAND_RIGHT",
+      "side": "Right",
+      "sourceFile": "HAND_RIGHT/METACARPAL_3_RIGHT.stl",
+      "vertices": 5307,
+      "triangles": 10610
+    },
+    {
+      "name": "Metacarpal 4.r",
+      "region": "HAND_RIGHT",
+      "side": "Right",
+      "sourceFile": "HAND_RIGHT/METACARPAL_4_RIGHT.stl",
+      "vertices": 3602,
+      "triangles": 7200
+    },
+    {
+      "name": "Metacarpal 5.r",
+      "region": "HAND_RIGHT",
+      "side": "Right",
+      "sourceFile": "HAND_RIGHT/METACARPAL_5_RIGHT.stl",
+      "vertices": 3868,
+      "triangles": 7732
+    },
+    {
+      "name": "Phalange hand 1.r",
+      "region": "HAND_RIGHT",
+      "side": "Right",
+      "sourceFile": "HAND_RIGHT/PHALANGE_HAND_1_RIGHT.stl",
+      "vertices": 3581,
+      "triangles": 7160
+    },
+    {
+      "name": "Phalange hand 2.r",
+      "region": "HAND_RIGHT",
+      "side": "Right",
+      "sourceFile": "HAND_RIGHT/PHALANGE_HAND_2_RIGHT.stl",
+      "vertices": 5770,
+      "triangles": 11536
+    },
+    {
+      "name": "Phalange hand 3.r",
+      "region": "HAND_RIGHT",
+      "side": "Right",
+      "sourceFile": "HAND_RIGHT/PHALANGE_HAND_3_RIGHT.stl",
+      "vertices": 6279,
+      "triangles": 12554
+    },
+    {
+      "name": "Phalange hand 4.r",
+      "region": "HAND_RIGHT",
+      "side": "Right",
+      "sourceFile": "HAND_RIGHT/PHALANGE_HAND_4_RIGHT.stl",
+      "vertices": 5566,
+      "triangles": 11128
+    },
+    {
+      "name": "Phalange hand 5.r",
+      "region": "HAND_RIGHT",
+      "side": "Right",
+      "sourceFile": "HAND_RIGHT/PHALANGE_HAND_5_RIGHT.stl",
+      "vertices": 4044,
+      "triangles": 8084
+    },
+    {
+      "name": "Pisiform.r",
+      "region": "HAND_RIGHT",
+      "side": "Right",
+      "sourceFile": "HAND_RIGHT/PISIFORM_RIGHT.stl",
+      "vertices": 1098,
+      "triangles": 2192
+    },
+    {
+      "name": "Scaphoid.r",
+      "region": "HAND_RIGHT",
+      "side": "Right",
+      "sourceFile": "HAND_RIGHT/SCAPHOID_RIGHT.stl",
+      "vertices": 2654,
+      "triangles": 5304
+    },
+    {
+      "name": "Trapezium.r",
+      "region": "HAND_RIGHT",
+      "side": "Right",
+      "sourceFile": "HAND_RIGHT/TRAPEZIUM_RIGHT.stl",
+      "vertices": 2006,
+      "triangles": 4008
+    },
+    {
+      "name": "Trapezoid.r",
+      "region": "HAND_RIGHT",
+      "side": "Right",
+      "sourceFile": "HAND_RIGHT/TRAPEZOID_RIGHT.stl",
+      "vertices": 1328,
+      "triangles": 2652
+    },
+    {
+      "name": "Triquetrum.r",
+      "region": "HAND_RIGHT",
+      "side": "Right",
+      "sourceFile": "HAND_RIGHT/TRIQUETRUM_RIGHT.stl",
+      "vertices": 1602,
+      "triangles": 3200
+    },
+    {
+      "name": "Femur.l",
+      "region": "LOWER_EXTREMITY_LEFT",
+      "side": "Left",
+      "sourceFile": "LOWER_EXTREMITY_LEFT/FEMUR_LEFT.stl",
+      "vertices": 35933,
+      "triangles": 72082
+    },
+    {
+      "name": "Fibula.l",
+      "region": "LOWER_EXTREMITY_LEFT",
+      "side": "Left",
+      "sourceFile": "LOWER_EXTREMITY_LEFT/FIBULA_LEFT.stl",
+      "vertices": 9122,
+      "triangles": 18274
+    },
+    {
+      "name": "Hip bone.l",
+      "region": "LOWER_EXTREMITY_LEFT",
+      "side": "Left",
+      "sourceFile": "LOWER_EXTREMITY_LEFT/HIP_LEFT.stl",
+      "vertices": 38629,
+      "triangles": 77598
+    },
+    {
+      "name": "Patella.l",
+      "region": "LOWER_EXTREMITY_LEFT",
+      "side": "Left",
+      "sourceFile": "LOWER_EXTREMITY_LEFT/PATELLA_LEFT.stl",
+      "vertices": 8973,
+      "triangles": 17944
+    },
+    {
+      "name": "Tibia.l",
+      "region": "LOWER_EXTREMITY_LEFT",
+      "side": "Left",
+      "sourceFile": "LOWER_EXTREMITY_LEFT/TIBIA_LEFT.stl",
+      "vertices": 23701,
+      "triangles": 47524
+    },
+    {
+      "name": "Femur.r",
+      "region": "LOWER_EXTREMITY_RIGHT",
+      "side": "Right",
+      "sourceFile": "LOWER_EXTREMITY_RIGHT/FEMUR_RIGHT.stl",
+      "vertices": 36231,
+      "triangles": 72626
+    },
+    {
+      "name": "Fibula.r",
+      "region": "LOWER_EXTREMITY_RIGHT",
+      "side": "Right",
+      "sourceFile": "LOWER_EXTREMITY_RIGHT/FIBULA_RIGHT.stl",
+      "vertices": 9192,
+      "triangles": 18410
+    },
+    {
+      "name": "Hip bone.r",
+      "region": "LOWER_EXTREMITY_RIGHT",
+      "side": "Right",
+      "sourceFile": "LOWER_EXTREMITY_RIGHT/HIP_RIGHT.stl",
+      "vertices": 38369,
+      "triangles": 77048
+    },
+    {
+      "name": "Patella.r",
+      "region": "LOWER_EXTREMITY_RIGHT",
+      "side": "Right",
+      "sourceFile": "LOWER_EXTREMITY_RIGHT/PATELLA_RIGHT.stl",
+      "vertices": 9174,
+      "triangles": 18348
+    },
+    {
+      "name": "Tibia.r",
+      "region": "LOWER_EXTREMITY_RIGHT",
+      "side": "Right",
+      "sourceFile": "LOWER_EXTREMITY_RIGHT/TIBIA_RIGHT.stl",
+      "vertices": 23982,
+      "triangles": 48068
+    },
+    {
+      "name": "Skull (Cranium & Maxilla)",
+      "region": "SKULL",
+      "side": "Midline",
+      "sourceFile": "SKULL/SKULL_CRANIAL_MAXILLA.stl",
+      "vertices": 111090,
+      "triangles": 223148
+    },
+    {
+      "name": "Mandible",
+      "region": "SKULL",
+      "side": "Midline",
+      "sourceFile": "SKULL/SKULL_MANDIBLE.stl",
+      "vertices": 10286,
+      "triangles": 20750
+    },
+    {
+      "name": "Sacrum",
+      "region": "SPINAL_COLUMN",
+      "side": "Midline",
+      "sourceFile": "SPINAL_COLUMN/SACRUM.stl",
+      "vertices": 25445,
+      "triangles": 51116
+    },
+    {
+      "name": "Vertebra c1",
+      "region": "SPINAL_COLUMN",
+      "side": "Midline",
+      "sourceFile": "SPINAL_COLUMN/VERTEBRA_C1.stl",
+      "vertices": 4112,
+      "triangles": 8266
+    },
+    {
+      "name": "Vertebra c2",
+      "region": "SPINAL_COLUMN",
+      "side": "Midline",
+      "sourceFile": "SPINAL_COLUMN/VERTEBRA_C2.stl",
+      "vertices": 3678,
+      "triangles": 7392
+    },
+    {
+      "name": "Vertebra c3",
+      "region": "SPINAL_COLUMN",
+      "side": "Midline",
+      "sourceFile": "SPINAL_COLUMN/VERTEBRA_C3.stl",
+      "vertices": 9060,
+      "triangles": 18128
+    },
+    {
+      "name": "Vertebra c4",
+      "region": "SPINAL_COLUMN",
+      "side": "Midline",
+      "sourceFile": "SPINAL_COLUMN/VERTEBRA_C4.stl",
+      "vertices": 9209,
+      "triangles": 18432
+    },
+    {
+      "name": "Vertebra c5",
+      "region": "SPINAL_COLUMN",
+      "side": "Midline",
+      "sourceFile": "SPINAL_COLUMN/VERTEBRA_C5.stl",
+      "vertices": 10580,
+      "triangles": 21180
+    },
+    {
+      "name": "Vertebra c6",
+      "region": "SPINAL_COLUMN",
+      "side": "Midline",
+      "sourceFile": "SPINAL_COLUMN/VERTEBRA_C6.stl",
+      "vertices": 3262,
+      "triangles": 6560
+    },
+    {
+      "name": "Vertebra c7",
+      "region": "SPINAL_COLUMN",
+      "side": "Midline",
+      "sourceFile": "SPINAL_COLUMN/VERTEBRA_C7.stl",
+      "vertices": 3821,
+      "triangles": 7684
+    },
+    {
+      "name": "Vertebra l1",
+      "region": "SPINAL_COLUMN",
+      "side": "Midline",
+      "sourceFile": "SPINAL_COLUMN/VERTEBRA_L1.stl",
+      "vertices": 7078,
+      "triangles": 14208
+    },
+    {
+      "name": "Vertebra l2",
+      "region": "SPINAL_COLUMN",
+      "side": "Midline",
+      "sourceFile": "SPINAL_COLUMN/VERTEBRA_L2.stl",
+      "vertices": 8178,
+      "triangles": 16408
+    },
+    {
+      "name": "Vertebra l3",
+      "region": "SPINAL_COLUMN",
+      "side": "Midline",
+      "sourceFile": "SPINAL_COLUMN/VERTEBRA_L3.stl",
+      "vertices": 9305,
+      "triangles": 18672
+    },
+    {
+      "name": "Vertebra l4",
+      "region": "SPINAL_COLUMN",
+      "side": "Midline",
+      "sourceFile": "SPINAL_COLUMN/VERTEBRA_L4.stl",
+      "vertices": 9452,
+      "triangles": 18990
+    },
+    {
+      "name": "Vertebra l5",
+      "region": "SPINAL_COLUMN",
+      "side": "Midline",
+      "sourceFile": "SPINAL_COLUMN/VERTEBRA_L5.stl",
+      "vertices": 9049,
+      "triangles": 18142
+    },
+    {
+      "name": "Vertebra l6",
+      "region": "SPINAL_COLUMN",
+      "side": "Midline",
+      "sourceFile": "SPINAL_COLUMN/VERTEBRA_L6.stl",
+      "vertices": 9363,
+      "triangles": 18796
+    },
+    {
+      "name": "Vertebra t1",
+      "region": "SPINAL_COLUMN",
+      "side": "Midline",
+      "sourceFile": "SPINAL_COLUMN/VERTEBRA_T1.stl",
+      "vertices": 4189,
+      "triangles": 8422
+    },
+    {
+      "name": "Vertebra t10",
+      "region": "SPINAL_COLUMN",
+      "side": "Midline",
+      "sourceFile": "SPINAL_COLUMN/VERTEBRA_T10.stl",
+      "vertices": 5595,
+      "triangles": 11224
+    },
+    {
+      "name": "Vertebra t11",
+      "region": "SPINAL_COLUMN",
+      "side": "Midline",
+      "sourceFile": "SPINAL_COLUMN/VERTEBRA_T11.stl",
+      "vertices": 5774,
+      "triangles": 11592
+    },
+    {
+      "name": "Vertebra t12",
+      "region": "SPINAL_COLUMN",
+      "side": "Midline",
+      "sourceFile": "SPINAL_COLUMN/VERTEBRA_T12.stl",
+      "vertices": 6168,
+      "triangles": 12386
+    },
+    {
+      "name": "Vertebra t2",
+      "region": "SPINAL_COLUMN",
+      "side": "Midline",
+      "sourceFile": "SPINAL_COLUMN/VERTEBRA_T2.stl",
+      "vertices": 4316,
+      "triangles": 8652
+    },
+    {
+      "name": "Vertebra t3",
+      "region": "SPINAL_COLUMN",
+      "side": "Midline",
+      "sourceFile": "SPINAL_COLUMN/VERTEBRA_T3.stl",
+      "vertices": 4463,
+      "triangles": 8964
+    },
+    {
+      "name": "Vertebra t4",
+      "region": "SPINAL_COLUMN",
+      "side": "Midline",
+      "sourceFile": "SPINAL_COLUMN/VERTEBRA_T4.stl",
+      "vertices": 4405,
+      "triangles": 8848
+    },
+    {
+      "name": "Vertebra t5",
+      "region": "SPINAL_COLUMN",
+      "side": "Midline",
+      "sourceFile": "SPINAL_COLUMN/VERTEBRA_T5.stl",
+      "vertices": 4428,
+      "triangles": 8888
+    },
+    {
+      "name": "Vertebra t6",
+      "region": "SPINAL_COLUMN",
+      "side": "Midline",
+      "sourceFile": "SPINAL_COLUMN/VERTEBRA_T6.stl",
+      "vertices": 4613,
+      "triangles": 9264
+    },
+    {
+      "name": "Vertebra t7",
+      "region": "SPINAL_COLUMN",
+      "side": "Midline",
+      "sourceFile": "SPINAL_COLUMN/VERTEBRA_T7.stl",
+      "vertices": 4730,
+      "triangles": 9498
+    },
+    {
+      "name": "Vertebra t8",
+      "region": "SPINAL_COLUMN",
+      "side": "Midline",
+      "sourceFile": "SPINAL_COLUMN/VERTEBRA_T8.stl",
+      "vertices": 4967,
+      "triangles": 9958
+    },
+    {
+      "name": "Vertebra t9",
+      "region": "SPINAL_COLUMN",
+      "side": "Midline",
+      "sourceFile": "SPINAL_COLUMN/VERTEBRA_T9.stl",
+      "vertices": 4992,
+      "triangles": 10022
+    },
+    {
+      "name": "Tenth rib.l",
+      "region": "THORAX",
+      "side": "Left",
+      "sourceFile": "THORAX/RIB_10_LEFT.stl",
+      "vertices": 4554,
+      "triangles": 9136
+    },
+    {
+      "name": "Tenth rib.r",
+      "region": "THORAX",
+      "side": "Right",
+      "sourceFile": "THORAX/RIB_10_RIGHT.stl",
+      "vertices": 4104,
+      "triangles": 8244
+    },
+    {
+      "name": "Eleventh rib.l",
+      "region": "THORAX",
+      "side": "Left",
+      "sourceFile": "THORAX/RIB_11_LEFT.stl",
+      "vertices": 10737,
+      "triangles": 21472
+    },
+    {
+      "name": "Eleventh rib.r",
+      "region": "THORAX",
+      "side": "Right",
+      "sourceFile": "THORAX/RIB_11_RIGHT.stl",
+      "vertices": 3496,
+      "triangles": 7028
+    },
+    {
+      "name": "Twelfth rib.l",
+      "region": "THORAX",
+      "side": "Left",
+      "sourceFile": "THORAX/RIB_12_LEFT.stl",
+      "vertices": 6385,
+      "triangles": 12768
+    },
+    {
+      "name": "Twelfth rib.r",
+      "region": "THORAX",
+      "side": "Right",
+      "sourceFile": "THORAX/RIB_12_RIGHT.stl",
+      "vertices": 8058,
+      "triangles": 16112
+    },
+    {
+      "name": "First rib.l",
+      "region": "THORAX",
+      "side": "Left",
+      "sourceFile": "THORAX/RIB_1_LEFT.stl",
+      "vertices": 3342,
+      "triangles": 6706
+    },
+    {
+      "name": "First rib.r",
+      "region": "THORAX",
+      "side": "Right",
+      "sourceFile": "THORAX/RIB_1_RIGHT.stl",
+      "vertices": 3612,
+      "triangles": 7252
+    },
+    {
+      "name": "Second rib.l",
+      "region": "THORAX",
+      "side": "Left",
+      "sourceFile": "THORAX/RIB_2_LEFT.stl",
+      "vertices": 4108,
+      "triangles": 8238
+    },
+    {
+      "name": "Second rib.r",
+      "region": "THORAX",
+      "side": "Right",
+      "sourceFile": "THORAX/RIB_2_RIGHT.stl",
+      "vertices": 3956,
+      "triangles": 7942
+    },
+    {
+      "name": "Third rib.l",
+      "region": "THORAX",
+      "side": "Left",
+      "sourceFile": "THORAX/RIB_3_LEFT.stl",
+      "vertices": 4598,
+      "triangles": 9234
+    },
+    {
+      "name": "Third rib.r",
+      "region": "THORAX",
+      "side": "Right",
+      "sourceFile": "THORAX/RIB_3_RIGHT.stl",
+      "vertices": 4471,
+      "triangles": 9000
+    },
+    {
+      "name": "Fourth rib.l",
+      "region": "THORAX",
+      "side": "Left",
+      "sourceFile": "THORAX/RIB_4_LEFT.stl",
+      "vertices": 4995,
+      "triangles": 10028
+    },
+    {
+      "name": "Fourth rib.r",
+      "region": "THORAX",
+      "side": "Right",
+      "sourceFile": "THORAX/RIB_4_RIGHT.stl",
+      "vertices": 4818,
+      "triangles": 9676
+    },
+    {
+      "name": "Fifth rib.l",
+      "region": "THORAX",
+      "side": "Left",
+      "sourceFile": "THORAX/RIB_5_LEFT.stl",
+      "vertices": 5340,
+      "triangles": 10720
+    },
+    {
+      "name": "Fifth rib.r",
+      "region": "THORAX",
+      "side": "Right",
+      "sourceFile": "THORAX/RIB_5_RIGHT.stl",
+      "vertices": 5169,
+      "triangles": 10376
+    },
+    {
+      "name": "Sixth rib.l",
+      "region": "THORAX",
+      "side": "Left",
+      "sourceFile": "THORAX/RIB_6_LEFT.stl",
+      "vertices": 5276,
+      "triangles": 10572
+    },
+    {
+      "name": "Sixth rib.r",
+      "region": "THORAX",
+      "side": "Right",
+      "sourceFile": "THORAX/RIB_6_RIGHT.stl",
+      "vertices": 5392,
+      "triangles": 10814
+    },
+    {
+      "name": "Seventh rib.l",
+      "region": "THORAX",
+      "side": "Left",
+      "sourceFile": "THORAX/RIB_7_LEFT.stl",
+      "vertices": 5849,
+      "triangles": 11742
+    },
+    {
+      "name": "Seventh rib.r",
+      "region": "THORAX",
+      "side": "Right",
+      "sourceFile": "THORAX/RIB_7_RIGHT.stl",
+      "vertices": 5881,
+      "triangles": 11808
+    },
+    {
+      "name": "Eighth rib.l",
+      "region": "THORAX",
+      "side": "Left",
+      "sourceFile": "THORAX/RIB_8_LEFT.stl",
+      "vertices": 5672,
+      "triangles": 11382
+    },
+    {
+      "name": "Eighth rib.r",
+      "region": "THORAX",
+      "side": "Right",
+      "sourceFile": "THORAX/RIB_8_RIGHT.stl",
+      "vertices": 5522,
+      "triangles": 11086
+    },
+    {
+      "name": "Ninth rib.l",
+      "region": "THORAX",
+      "side": "Left",
+      "sourceFile": "THORAX/RIB_9_LEFT.stl",
+      "vertices": 5192,
+      "triangles": 10422
+    },
+    {
+      "name": "Ninth rib.r",
+      "region": "THORAX",
+      "side": "Right",
+      "sourceFile": "THORAX/RIB_9_RIGHT.stl",
+      "vertices": 5210,
+      "triangles": 10470
+    },
+    {
+      "name": "Sternum",
+      "region": "THORAX",
+      "side": "Midline",
+      "sourceFile": "THORAX/STERNUM.stl",
+      "vertices": 8506,
+      "triangles": 17070
+    },
+    {
+      "name": "Clavicle.l",
+      "region": "UPPER_EXTREMITY_LEFT",
+      "side": "Left",
+      "sourceFile": "UPPER_EXTREMITY_LEFT/CLAVICLE_LEFT.stl",
+      "vertices": 4963,
+      "triangles": 9942
+    },
+    {
+      "name": "Clavicle.r",
+      "region": "UPPER_EXTREMITY_RIGHT",
+      "side": "Right",
+      "sourceFile": "UPPER_EXTREMITY_RIGHT/CLAVICLE_RIGHT.stl",
+      "vertices": 5307,
+      "triangles": 10632
+    }
+  ]
+}
