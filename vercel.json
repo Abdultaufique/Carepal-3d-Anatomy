@@ -3,14 +3,12 @@
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
   "functions": {
-    "api/[...path].ts": {
+    "api/index.ts": {
       "includeFiles": "server/database/migrations/**"
     }
   },
   "rewrites": [
-    {
-      "source": "/((?!api/|models/|assets/|favicon\\.svg|og-image\\.svg).*)",
-      "destination": "/index.html"
-    }
+    { "source": "/api/(.*)", "destination": "/api?__path=$1" },
+    { "source": "/((?!api(?:/|$)|models/|assets/|favicon\\.svg|og-image\\.svg).*)", "destination": "/index.html" }
   ]
 }
